@@ -32,9 +32,11 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
 
 <!-- activity -->
 
-- 27 Dec · **arcade** [![View commit](public/open.svg)](https://github.com/gavin100305/arcade/commit/d368cc58db319e9d415b6113a9157749d950fb7a) · Replace empty room counts and screen labels with Solo guidance and test phone routing
-- 27 Dec · **Portfolio** [![View commit](public/open.svg)](https://github.com/gavin100305/Portfolio/commit/70422206c7e51ffc0dbaacb4041386b07cd325b9) · Replace the portfolio résumé with Gavin Soares’s updated CV
-- 19 Dec · **rowgrain** [![View commit](public/open.svg)](https://github.com/gavin100305/rowgrain/commit/f4eae691d221f100a314a1804a683151ffb84168) · Animate the Rowgrain wordmark into the header and reveal the original hero
+<p align="center">
+  <a href="https://github.com/gavin100305/rowgrain/commit/f4eae691d221f100a314a1804a683151ffb84168" title="19 Dec &#183; rowgrain &#183; Animate the Rowgrain wordmark into the header and reveal the original hero"><img width="32%" src="public/commit-left.svg" alt="19 Dec &#183; rowgrain &#183; Animate the Rowgrain wordmark into the header and reveal the original hero"></a>
+  <a href="https://github.com/gavin100305/Portfolio/commit/70422206c7e51ffc0dbaacb4041386b07cd325b9" title="27 Dec &#183; Portfolio &#183; Replace the portfolio résumé with Gavin Soares’s updated CV"><img width="32%" src="public/commit-center.svg" alt="27 Dec &#183; Portfolio &#183; Replace the portfolio résumé with Gavin Soares’s updated CV"></a>
+  <a href="https://github.com/gavin100305/arcade/commit/d368cc58db319e9d415b6113a9157749d950fb7a" title="27 Dec &#183; arcade &#183; Replace empty room counts and screen labels with Solo guidance and test phone routing"><img width="32%" src="public/commit-right.svg" alt="27 Dec &#183; arcade &#183; Replace empty room counts and screen labels with Solo guidance and test phone routing"></a>
+</p>
 
 <!-- end activity -->
 

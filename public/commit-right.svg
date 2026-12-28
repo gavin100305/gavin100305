@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 172" font-family="Arial,sans-serif">
+<title>arcade · Replace empty room counts and screen labels with Solo guidance and test phone routing</title>
+<style>
+@media(max-width:160px){.sha{display:none}.repo{font-size:30px}.date{font-size:28px}}
+</style>
+<rect x=".75" y=".75" width="294.5" height="170.5" rx="14" fill="#101010" stroke="#393939" stroke-width="1.5"/>
+<g fill="none" stroke="#999" stroke-width="3">
+  <path d="M-1 68 H148"/>
+<path d="M32 68 C75 68 73 94 115 94 Q148 94 148 68" stroke="#606060"/>
+
+</g>
+<circle cx="148" cy="68" r="17" fill="#101010" stroke="#686868" stroke-width="1.5"/>
+<circle cx="148" cy="68" r="10" fill="white" stroke="white" stroke-width="3"/>
+<g text-anchor="middle" fill="#fafafa">
+  <text class="date" x="148" y="35" font-family="monospace" font-size="21">27 Dec</text>
+  <text class="repo" x="148" y="127" font-weight="bold" font-size="24">arcade</text>
+  <text class="sha" x="148" y="153" font-family="monospace" font-size="18" fill="#aaa">d368cc5</text>
+</g>
+<path d="M255 34l16-16h-14m14 0v14" stroke="#aaa" fill="none" stroke-width="2"/>
+</svg>

@@ -14,9 +14,36 @@ const get = async endpoint => {
   return response.json();
 };
 
-// Escape Markdown and HTML from commit subjects before inserting into the README.
+// Escape public text before embedding it in HTML and SVG.
 const plain = value => value.replace(/[^\p{L}\p{N} ,.!?–—’'-]/gu,
   char => '&#' + char.codePointAt(0) + ';');
+
+// Each section is a separate image so GitHub can link each node to its commit.
+function drawCommit({repo, sha, date, title}, index, count) {
+  const start = index === 0 ? 148 : -1;
+  const end = index === count-1 ? 148 : 298;
+  const label = repo.length > 13 ? repo.slice(0,11)+'…' : repo;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 172" font-family="Arial,sans-serif">
+<title>${plain(repo)} · ${plain(title)}</title>
+<style>
+@media(max-width:160px){.sha{display:none}.repo{font-size:30px}.date{font-size:28px}}
+</style>
+<rect x=".75" y=".75" width="294.5" height="170.5" rx="14" fill="#101010" stroke="#393939" stroke-width="1.5"/>
+<g fill="none" stroke="#999" stroke-width="3">
+  <path d="M${start} 68 H${end}"/>
+${index > 0 ? '<path d="M32 68 C75 68 73 94 115 94 Q148 94 148 68" stroke="#606060"/>' : ''}
+${index+1 < count ? '<path d="M148 68 Q148 94 181 94 C223 94 221 68 264 68" stroke="#606060"/>' : ''}
+</g>
+<circle cx="148" cy="68" r="17" fill="#101010" stroke="#686868" stroke-width="1.5"/>
+<circle cx="148" cy="68" r="10" fill="${index===count-1 ? 'white' : '#111'}" stroke="white" stroke-width="3"/>
+<g text-anchor="middle" fill="#fafafa">
+  <text class="date" x="148" y="35" font-family="monospace" font-size="21">${date}</text>
+  <text class="repo" x="148" y="127" font-weight="bold" font-size="24">${plain(label)}</text>
+  <text class="sha" x="148" y="153" font-family="monospace" font-size="18" fill="#aaa">${sha.slice(0,7)}</text>
+</g>
+<path d="M255 34l16-16h-14m14 0v14" stroke="#aaa" fill="none" stroke-width="2"/>
+</svg>\n`;
+}
 
 async function recent() {
   const events = await get('users/gavin100305/events/public?per_page=100');
@@ -31,12 +58,21 @@ async function recent() {
     const date = new Date(created_at).toLocaleDateString('en-GB', {
       day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata'
     });
-    const link = '[![View commit](public/open.svg)](https://github.com/' + repo.name + '/commit/' + payload.head + ')';
-    entries.set(repo.name, '- ' + date + ' · **' + plain(repo.name.split('/')[1]) + '** ' + link + ' · ' + plain(title));
+    entries.set(repo.name, {repo:repo.name.split('/')[1], date, title, sha:payload.head});
     if (entries.size === 3) break;
   }
   if (!entries.size) return;
-  const block = '<!-- activity -->\n\n' + [...entries.values()].join('\n') + '\n\n<!-- end activity -->';
+  const changes = [...entries.values()].reverse();
+  const links = [];
+  for (const [i, change] of changes.entries()) {
+    const {repo, title, sha, date} = change;
+    const src = 'public/commit-' + ['left','center','right'][i] + '.svg';
+    await writeFile(new URL('../'+src, import.meta.url), drawCommit(change, i, changes.length));
+    const description = plain(date + ' · ' + repo + ' · ' + title);
+    links.push(`  <a href="https://github.com/gavin100305/${repo}/commit/${sha}" title="${description}"><img width="32%" src="${src}" alt="${description}"></a>`);
+  }
+  const block = '<!-- activity -->\n\n<p align="center">\n' + links.join('\n') +
+    '\n</p>\n\n<!-- end activity -->';
   await writeFile(file, readme.replace(marker, () => block));
 }
 await recent().catch(error => {
