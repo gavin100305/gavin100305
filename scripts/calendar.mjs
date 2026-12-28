@@ -1,3 +1,4 @@
+import { weekClear } from './week-clear.mjs';
 // This public endpoint is the GitHub calendar used by the portfolio.
 import assert from 'node:assert/strict';
 import { writeFile } from 'node:fs/promises';
@@ -54,7 +55,7 @@ console.log(statsText);
 function calendar(compact) {
   const perRow = compact ? Math.ceil(columns/2) : columns;
   const width = left + perRow * step + 18;
-  const height = compact ? 459 : 254;
+  const tiles = [];
   const cells = days.map(({date, count}, i) => {
     const day = new Date(date);
     const week = Math.floor((i + offset)/7);
@@ -64,21 +65,28 @@ function calendar(compact) {
     const y = row + 45 + day.getUTCDay()*step;
     const month = day.getUTCDate() === 1
       ? `<text x="${Math.min(x,width-34)}" y="${row+31}">${months.format(day)}</text>` : '';
-    return `${month}<rect x="${x}" y="${y}" width="11" height="11" rx="2.5" fill="${colors[intensity(count)]}"><title>${date} · ${count}</title></rect>`;
+    if (count) tiles.push({x,y,count,color:colors[intensity(count)]});
+    return `${month}<rect class="${count ? 'active':'empty'}" x="${x}" y="${y}" width="11" height="11" rx="2.5" fill="${colors[intensity(count)]}"><title>${date} · ${count}</title></rect>`;
   });
+  const game = weekClear(tiles, width, compact ? 286 : 142, compact);
+  const height = (compact ? 459 : 254) + game.height;
   const labels = ['Mon','Wed','Fri'].map((d,i)=>`<text x="16" y="${70+i*28}">${d}</text>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="${compact ? 16 : 14}">
+${game.css}
 <title>${range}. ${summary}. Current streak: ${streak}. Longest streak: ${best}. ${statsText}.</title>
 <rect x=".5" y=".5" width="${width-1}" height="${height-1}" rx="12" fill="#101010" stroke="#393939"/>
 ${labels}
 ${compact ? '<g transform="translate(0 145)">'+labels+'</g>' : ''}
 ${cells.join('\n')}
+${game.art}
+<g transform="translate(0 ${game.height})">
 <text x="${compact ? 16 : left}" y="${compact ? 315 : 173}" font-size="${compact ? 17 : 15}" fill="#eee">${summary}</text>
 <text x="${compact ? 16 : width/2}" text-anchor="${compact ? 'start' : 'middle'}" y="${compact ? 340 : 173}">Streak: ${streak}d · Best: ${best}d</text>
 <g transform="translate(${width-175} ${compact ? 340 : 173})">
 <text>Less</text>
 ${colors.map((c,i)=>`<rect x="${40+i*15}" y="-11" width="11" height="11" rx="2.5" fill="${c}"/>`).join('')}
 <text x="120">More</text>
+</g>
 </g>
 <path stroke="#343434" d="M18 ${height- (compact ? 101 : 61)}H${width-18}"/>
 <g transform="translate(${compact ? 17 : 29} ${height-(compact ? 78 : 30)})">
