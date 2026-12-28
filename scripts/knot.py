@@ -55,9 +55,9 @@ def render():
 @keyframes turn{{0%{{visibility:visible}}{100/FRAMES:.8f}%,100%{{visibility:hidden}}}}
 </style>
 <rect width="1200" height="400" rx="18" fill="#080808"/>
-<text x="67" y="201" fill="#fafafa" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="92" letter-spacing="-5">Gavin Soares</text>
-<text x="73" y="263" fill="#bcbcbc" font-family="monospace" font-size="28">Full-stack developer  ·  Mumbai, IN</text>
-<g class="knot" fill="#fff" transform="translate(770 31)" xml:space="preserve">
+<text x="67" y="201" fill="#ffd09e" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="92" letter-spacing="-5">Gavin Soares</text>
+<text x="73" y="263" fill="#b4c5bf" font-family="monospace" font-size="28">Full-stack developer  ·  Mumbai, IN</text>
+<g class="knot" fill="#87dec7" transform="translate(770 31)" xml:space="preserve">
 {chr(10).join(frames)}
 </g>
 </svg>

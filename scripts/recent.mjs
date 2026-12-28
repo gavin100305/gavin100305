@@ -29,19 +29,19 @@ function drawCommit({repo, sha, date, title}, index, count) {
 @media(max-width:160px){.sha{display:none}.repo{font-size:30px}.date{font-size:28px}}
 </style>
 <rect x=".75" y=".75" width="294.5" height="170.5" rx="14" fill="#101010" stroke="#393939" stroke-width="1.5"/>
-<g fill="none" stroke="#999" stroke-width="3">
+<g fill="none" stroke="#92aba4" stroke-width="3">
   <path d="M${start} 68 H${end}"/>
-${index > 0 ? '<path d="M32 68 C75 68 73 94 115 94 Q148 94 148 68" stroke="#606060"/>' : ''}
-${index+1 < count ? '<path d="M148 68 Q148 94 181 94 C223 94 221 68 264 68" stroke="#606060"/>' : ''}
+${index > 0 ? '<path d="M32 68 C75 68 73 94 115 94 Q148 94 148 68" stroke="#45695f"/>' : ''}
+${index+1 < count ? '<path d="M148 68 Q148 94 181 94 C223 94 221 68 264 68" stroke="#45695f"/>' : ''}
 </g>
-<circle cx="148" cy="68" r="17" fill="#101010" stroke="#686868" stroke-width="1.5"/>
-<circle cx="148" cy="68" r="10" fill="${index===count-1 ? 'white' : '#111'}" stroke="white" stroke-width="3"/>
-<g text-anchor="middle" fill="#fafafa">
+<circle cx="148" cy="68" r="17" fill="#101010" stroke="#50766b" stroke-width="1.5"/>
+<circle cx="148" cy="68" r="10" fill="${index===count-1 ? '#87dec7' : '#111'}" stroke="#87dec7" stroke-width="3"/>
+<g text-anchor="middle" fill="#ffd09e">
   <text class="date" x="148" y="35" font-family="monospace" font-size="21">${date}</text>
   <text class="repo" x="148" y="127" font-weight="bold" font-size="24">${plain(label)}</text>
-  <text class="sha" x="148" y="153" font-family="monospace" font-size="18" fill="#aaa">${sha.slice(0,7)}</text>
+  <text class="sha" x="148" y="153" font-family="monospace" font-size="18" fill="#a4b9b4">${sha.slice(0,7)}</text>
 </g>
-<path d="M255 34l16-16h-14m14 0v14" stroke="#aaa" fill="none" stroke-width="2"/>
+<path d="M255 34l16-16h-14m14 0v14" stroke="#a4b9b4" fill="none" stroke-width="2"/>
 </svg>\n`;
 }
 

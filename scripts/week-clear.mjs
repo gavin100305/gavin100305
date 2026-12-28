@@ -19,8 +19,8 @@ export function weekClear(tiles, width, top, compact) {
   const art = [];
   const slot = i => center + (i-3)*pitch;
   const label = (x,y,content,style='') => `<text x="${x}" y="${y}" ${style}>${content}</text>`;
-  const caption = 'fill="#bcbcbc" font-size="13" letter-spacing="1.4" font-weight="bold"';
-  const value = 'fill="#fafafa" font-size="23" font-weight="bold"';
+  const caption = 'fill="#b4c5bf" font-size="13" letter-spacing="1.4" font-weight="bold"';
+  const value = 'fill="#ffd09e" font-size="23" font-weight="bold"';
   const lx = compact ? 25 : 34;
   const rx = width-lx;
   const line = y + (compact ? 60 : -7);
@@ -63,7 +63,7 @@ export function weekClear(tiles, width, top, compact) {
     const target=`translate(${dx}px,${dy}px)`;
     css.push(`@keyframes fly${i}{
 0%,${percent(launch)}{transform:${base};opacity:1;fill:${color}}
-${percent(launch+.12)}{transform:translate(${dx*.15}px,${dy*.45}px) scale(1.35);fill:#effff7}
+${percent(launch+.12)}{transform:translate(${dx*.15}px,${dy*.45}px) scale(1.35);fill:#ffce96}
 ${percent(land)}{transform:${target} scale(3.15);fill:#9ae6c7}
 ${percent(land+.07)},${percent(clear)}{transform:${target} scale(${size/11});opacity:1;fill:#9ae6c7}
 ${percent(clear+.17)}{transform:${target} scale(.1);opacity:0}
@@ -76,7 +76,7 @@ ${label(slot(j),y+6,count,`fill="#0b2018" font-weight="bold" font-size="16" text
   const extra=tiles.length%7;
   const result = `${tiles.length} active days = ${batches} weeks${extra?' + '+extra+'d':''}`;
   css.push(`@keyframes result{0%,${percent(end)}{opacity:0}${percent(end+.35)},${percent(end+2)}{opacity:1}${percent(end+2.3)},100%{opacity:0}}`);
-  art.push(label(center,extra?y+37:y+6,result,`text-anchor="middle" font-weight="bold" fill="#fff" font-size="15" style="animation:result ${duration}s linear infinite"`));
+  art.push(label(center,extra?y+37:y+6,result,`text-anchor="middle" font-weight="bold" fill="#87dec7" font-size="15" style="animation:result ${duration}s linear infinite"`));
   art.push(`</g><g class="still">${label(center,top+height/2,result,'fill="#a1f2cf" text-anchor="middle" font-size="16"')}</g>`);
   const styles = `<style>.game{display:none}
 @media(prefers-reduced-motion:no-preference){.game{display:inline}.still{display:none}.active{fill:#272727}}
