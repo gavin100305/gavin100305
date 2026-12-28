@@ -45,6 +45,10 @@ def render():
         frames.append(f'<text style="animation-delay:{delay:.6f}s">{art}</text>')
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
 <title>Gavin Soares — Full-stack developer in Mumbai</title>
+<defs>
+  <linearGradient id="sun"><stop stop-color="#ff608e"/><stop offset=".52" stop-color="#ff9254"/><stop offset="1" stop-color="#ffe04a"/></linearGradient>
+  <linearGradient id="prism" gradientUnits="userSpaceOnUse" x1="40" y1="15" x2="330" y2="310"><stop stop-color="#ff69cf"/><stop offset=".37" stop-color="#b379ff"/><stop offset=".7" stop-color="#4bdfff"/><stop offset="1" stop-color="#52ffad"/></linearGradient>
+</defs>
 <desc>A slowly rotating trefoil knot drawn with ASCII characters.</desc>
 <style>
 .knot text{{font:bold 10px "Courier New",monospace;white-space:pre;visibility:hidden}}
@@ -55,9 +59,9 @@ def render():
 @keyframes turn{{0%{{visibility:visible}}{100/FRAMES:.8f}%,100%{{visibility:hidden}}}}
 </style>
 <rect width="1200" height="400" rx="18" fill="#080808"/>
-<text x="67" y="201" fill="#ffd09e" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="92" letter-spacing="-5">Gavin Soares</text>
-<text x="73" y="263" fill="#b4c5bf" font-family="monospace" font-size="28">Full-stack developer  ·  Mumbai, IN</text>
-<g class="knot" fill="#87dec7" transform="translate(770 31)" xml:space="preserve">
+<text x="67" y="201" fill="url(#sun)" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="92" letter-spacing="-5">Gavin Soares</text>
+<text x="73" y="263" fill="#c4c3df" font-family="monospace" font-size="28">Full-stack developer  ·  Mumbai, IN</text>
+<g class="knot" fill="url(#prism)" transform="translate(770 31)" xml:space="preserve">
 {chr(10).join(frames)}
 </g>
 </svg>

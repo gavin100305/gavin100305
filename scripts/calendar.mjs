@@ -13,7 +13,7 @@ assert(days.length >= 365 && days.length <= 371);
 assert.equal(days.reduce((sum, d) => sum + d.count, 0), total);
 
 // Fixed bins keep small changes legible even when a few days have 80+ commits.
-const colors = ['#272727','#34685f','#429583','#69c4ac','#acf1d5'];
+const colors = ['#272727','#6336bb','#a061ff','#ff66ac','#ffda52'];
 const intensity = count => [1,3,7,16].filter(n => count >= n).length;
 const first = new Date(days[0].date);
 const offset = first.getUTCDay();
@@ -71,7 +71,7 @@ function calendar(compact) {
   const game = weekClear(tiles, width, compact ? 286 : 142, compact);
   const height = (compact ? 459 : 254) + game.height;
   const labels = ['Mon','Wed','Fri'].map((d,i)=>`<text x="16" y="${70+i*28}">${d}</text>`).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" fill="#b4c5bf" font-size="${compact ? 16 : 14}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" fill="#c4c3df" font-size="${compact ? 16 : 14}">
 ${game.css}
 <title>${range}. ${summary}. Current streak: ${streak}. Longest streak: ${best}. ${statsText}.</title>
 <rect x=".5" y=".5" width="${width-1}" height="${height-1}" rx="12" fill="#101010" stroke="#393939"/>
@@ -80,7 +80,7 @@ ${compact ? '<g transform="translate(0 145)">'+labels+'</g>' : ''}
 ${cells.join('\n')}
 ${game.art}
 <g transform="translate(0 ${game.height})">
-<text x="${compact ? 16 : left}" y="${compact ? 315 : 173}" font-size="${compact ? 17 : 15}" fill="#a5dece">${summary}</text>
+<text x="${compact ? 16 : left}" y="${compact ? 315 : 173}" font-size="${compact ? 17 : 15}" fill="#90dfff">${summary}</text>
 <text x="${compact ? 16 : width/2}" text-anchor="${compact ? 'start' : 'middle'}" y="${compact ? 340 : 173}">Streak: ${streak}d · Best: ${best}d</text>
 <g transform="translate(${width-175} ${compact ? 340 : 173})">
 <text>Less</text>
@@ -90,13 +90,13 @@ ${colors.map((c,i)=>`<rect x="${40+i*15}" y="-11" width="11" height="11" rx="2.5
 </g>
 <path stroke="#343434" d="M18 ${height- (compact ? 101 : 61)}H${width-18}"/>
 <g transform="translate(${compact ? 17 : 29} ${height-(compact ? 78 : 30)})">
-  <path d="M0 0h6m12 0h6M18 0a6 6 0 1 0-12 0 6 6 0 1 0 12 0" stroke="#90c9b0" stroke-width="2" fill="none"/>
-  <text x="34" y="6" font-size="17" font-weight="bold" fill="#a5dece">Public commits</text>
+  <path d="M0 0h6m12 0h6M18 0a6 6 0 1 0-12 0 6 6 0 1 0 12 0" stroke="#53e5ff" stroke-width="2" fill="none"/>
+  <text x="34" y="6" font-size="17" font-weight="bold" fill="#90dfff">Public commits</text>
 </g>
 ${stats.map(({window,count},i) => {
     const x = compact ? (i+.5)*width/3 : 302 + i*191;
     return `<g transform="translate(${x} ${height-(compact ? 47 : 30)})">
-  <text x="${compact ? 0 : -6}" y="7" text-anchor="${compact ? 'middle' : 'end'}" font-size="22" fill="#87dec7" font-weight="bold">${count}</text>
+  <text x="${compact ? 0 : -6}" y="7" text-anchor="${compact ? 'middle' : 'end'}" font-size="22" fill="#53e5ff" font-weight="bold">${count}</text>
   <text x="${compact ? 0 : 3}" y="${compact ? 30 : 6}" text-anchor="${compact ? 'middle' : 'start'}" font-size="16">Last ${window} days</text>
 </g>`;
   }).join('\n')}
