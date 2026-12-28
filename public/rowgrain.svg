@@ -12,7 +12,7 @@
   <pattern id="field" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".95" fill="#444"/></pattern>
   <linearGradient id="metal" x2="0.7" y2="1"><stop stop-color="#fdfdfd"/><stop offset=".45" stop-color="#e8e8e8"/><stop offset="1" stop-color="#797979"/></linearGradient>
   <clipPath id="area"><rect x="1" y="1" width="318" height="190" rx="15"/></clipPath>
-  
+
 </defs>
 <rect x=".7" y=".7" width="318.6" height="264.6" rx="15" fill="#101010" stroke="#3a3a3a" stroke-width="1.4"/>
 <g clip-path="url(#area)">
