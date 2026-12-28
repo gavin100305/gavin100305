@@ -27,7 +27,7 @@ export function jumpPath(heights, step) {
   return [...path,ground.at(-1)];
 }
 
-export function runner(days, offset, left, step) {
+export function runner(days, offset, step) {
   const weeks = Array(Math.ceil((days.length+offset)/7)).fill(0);
   days.forEach(({count},i) => { weeks[Math.floor((i+offset)/7)] += count; });
   const max = Math.max(1,...weeks);
@@ -41,7 +41,12 @@ export function runner(days, offset, left, step) {
   });
   const bars = heights.map((h,i) =>
     `<rect x="${i*step}" y="${-h}" width="11" height="${h}" fill="#686868"><title>${weeks[i]} contributions this week</title></rect>`);
-  return `<style>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${weeks.length*step-3} 88">
+<title>Weekly contributions</title>
+<defs><clipPath id="frame"><rect width="100%" height="88" rx="10"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="100%" height="88" fill="#101010"/>
+<style>
 @media(prefers-reduced-motion:no-preference){
   #runner{animation:run 14s linear -2.25s infinite}
   #stride{animation:stride .34s steps(1) infinite}
@@ -54,7 +59,7 @@ ${keyframes.join('\n')}
 @keyframes trail{50%{transform:translateY(-2px)}}
 </style>
 <defs><clipPath id="track"><rect x="0" y="-93" width="${weeks.length*step-3}" height="94"/></clipPath></defs>
-<g transform="translate(${left} 319)" clip-path="url(#track)">
+<g transform="translate(0 88)" clip-path="url(#track)">
   ${bars.join('\n  ')}
   <path stroke="#777" d="M0 0H${weeks.length*step}"/>
   <g id="runner" transform="translate(${still.x} ${-still.h})" fill="#fafafa">
@@ -65,5 +70,5 @@ ${keyframes.join('\n')}
     <path d="M-3 -22h12v7H-3z" fill="#101010"/>
     <path d="M0 -20h2v3H0z M6 -20h2v3H6z"/>
   </g>
-</g>`;
+</g></g></svg>\n`;
 }
