@@ -25,7 +25,7 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
 
 <picture>
   <source media="(max-width: 600px)" srcset="public/calendar-mobile.svg">
-  <img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions. Includes public repository, star and follower counts.">
+  <img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions. Includes public commits authored in the last 7, 30 and 365 days.">
 </picture>
 
 **Recent pushes**

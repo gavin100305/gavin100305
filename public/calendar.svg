@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 817 254" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="14">
-<title>28 Dec 2025 – 28 Dec 2026. 2,055 contributions on 161 days. Current streak: 4. Longest streak: 21. 38 Public repos, 52 Stars earned, 29 Followers.</title>
+<title>28 Dec 2025 – 28 Dec 2026. 2,055 contributions on 161 days. Current streak: 4. Longest streak: 21. Public commits: 243 in 7 days, 769 in 30 days, 1,328 in 365 days.</title>
 <rect x=".5" y=".5" width="816" height="253" rx="12" fill="#101010" stroke="#393939"/>
 <text x="16" y="70">Mon</text><text x="16" y="98">Wed</text><text x="16" y="126">Fri</text>
 
@@ -377,19 +377,20 @@
 <text x="120">More</text>
 </g>
 <path stroke="#343434" d="M18 193H799"/>
-<g transform="translate(136.16666666666666 224)">
-  <path transform="translate(-83 -12)" d="M5 3h14v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM3 19a2 2 0 0 1 2-2h14M8 7h6" fill="none" stroke="#91b8ed" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="-51" y="7" font-size="21" fill="white" font-weight="bold">38</text>
-  <text x="-16" y="6" text-anchor="start" font-size="16">Public repos</text>
+<g transform="translate(29 224)">
+  <path d="M0 0h6m12 0h6M18 0a6 6 0 1 0-12 0 6 6 0 1 0 12 0" stroke="#90c9b0" stroke-width="2" fill="none"/>
+  <text x="34" y="6" font-size="17" font-weight="bold" fill="#eee">Public commits</text>
 </g>
-<g transform="translate(408.5 224)">
-  <path transform="translate(-83 -12)" d="M12 2l3.1 6.5 7.2 1-5.2 5 1.3 7.1L12 18.2l-6.4 3.4 1.3-7.1-5.2-5 7.2-1Z" fill="none" stroke="#edca80" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="-51" y="7" font-size="21" fill="white" font-weight="bold">52</text>
-  <text x="-16" y="6" text-anchor="start" font-size="16">Stars earned</text>
+<g transform="translate(302 224)">
+  <text x="-6" y="7" text-anchor="end" font-size="22" fill="white" font-weight="bold">243</text>
+  <text x="3" y="6" text-anchor="start" font-size="16">Last 7 days</text>
 </g>
-<g transform="translate(680.8333333333334 224)">
-  <path transform="translate(-83 -12)" d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 4a4 4 0 0 1 0 7m1 4q4 1 4 6" fill="none" stroke="#87d1b5" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="-51" y="7" font-size="21" fill="white" font-weight="bold">29</text>
-  <text x="-16" y="6" text-anchor="start" font-size="16">Followers</text>
+<g transform="translate(493 224)">
+  <text x="-6" y="7" text-anchor="end" font-size="22" fill="white" font-weight="bold">769</text>
+  <text x="3" y="6" text-anchor="start" font-size="16">Last 30 days</text>
+</g>
+<g transform="translate(684 224)">
+  <text x="-6" y="7" text-anchor="end" font-size="22" fill="white" font-weight="bold">1,328</text>
+  <text x="3" y="6" text-anchor="start" font-size="16">Last 365 days</text>
 </g>
 </svg>
