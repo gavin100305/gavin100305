@@ -23,7 +23,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md public/calendar.svg public/runner.svg
+          git add README.md public/calendar.svg public/calendar-mobile.svg public/runner.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public GitHub activity"
             git push

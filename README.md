@@ -27,7 +27,10 @@ I study computer engineering and build software for the web and macOS. I care ab
 
 **GitHub activity**
 
-<img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions.">
+<picture>
+  <source media="(max-width: 600px)" srcset="public/calendar-mobile.svg">
+  <img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions.">
+</picture>
 
 **Recent pushes**
 
