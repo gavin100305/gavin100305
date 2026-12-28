@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 66">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 52">
 <title>Play Arcade</title>
-<style>@media(max-width:179px){text{font-size:31px}.icon{display:none}}</style>
-<rect x="1" y="7" width="318" height="58" rx="13" fill="#ff708a" stroke="#ff708a"/>
-<g class="icon" transform="translate(18 23) scale(1.1)" stroke="#151515" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9Q4 6 8 6H16Q20 6 21 10L23 18Q22 22 19 20L15 16H9L5 20Q1 22 1 18Z M5 11H10M7.5 8.5V13.5 M15 12h.3M18 10h.3"/></g>
-<text x="160" y="44" font-family="Arial,sans-serif" text-anchor="middle" font-size="23" font-weight="bold" fill="#101010">Play Arcade</text>
+<style>@media(max-width:179px){text{font-size:29px}rect{x:1px;width:318px;height:50px;y:1px}.icon{display:none}}</style>
+<rect x="30" y="5" width="260" height="44" rx="9" fill="#ffe04b" stroke="#ffe04b"/>
+<g class="icon" transform="translate(44 16) scale(.9)" stroke="#151515" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9Q4 6 8 6H16Q20 6 21 10L23 18Q22 22 19 20L15 16H9L5 20Q1 22 1 18Z M5 11H10M7.5 8.5V13.5 M15 12h.3M18 10h.3"/></g>
+<text x="160" y="34" font-family="Arial,sans-serif" text-anchor="middle" font-size="20" font-weight="bold" fill="#101010">Play Arcade</text>
 </svg>

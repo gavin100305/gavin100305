@@ -12,10 +12,10 @@
   <pattern id="field" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".95" fill="#444"/></pattern>
   <clipPath id="area"><rect x="1" y="1" width="318" height="190" rx="15"/></clipPath>
   <g id="mitt">
-<path d="M-31 22Q-50 10-46-11Q-44-27-28-27Q-24-49 4-49Q36-49 42-25Q52 17 19 30Z" fill="#ff4573"/>
+<path d="M-31 22Q-50 10-46-11Q-44-27-28-27Q-24-49 4-49Q36-49 42-25Q52 17 19 30Z" fill="#ff5154"/>
 <path d="M-38 13Q-10 34 14 18Q33 4 40-27Q55 12 20 30L-31 22Z" stroke="none" fill="url(#dots)"/>
 <path d="M-29-25Q-10-25-8-9Q-8 2-21 3Q-8 4 1 14" fill="none"/>
-<path d="M-16-32Q-6-45 15-39" fill="none" stroke="#ffe067" stroke-width="5"/>
+<path d="M-16-32Q-6-45 15-39" fill="none" stroke="#ffe04b" stroke-width="5"/>
 </g>
 </defs>
 <rect x=".7" y=".7" width="318.6" height="264.6" rx="15" fill="#101010" stroke="#3a3a3a" stroke-width="1.4"/>
@@ -24,46 +24,46 @@
 <g stroke="#080808" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
 
 <!-- Speed lines and ring ropes -->
-<path d="M19 152l268 32M20 166l256 30M43 72l39 13M65 60l18 11M38 100l29 2M237 52l29-23M254 59l24-11M209 46l8-22" stroke="#a89ae7" stroke-width="2"/>
+<path d="M19 152l268 32M20 166l256 30M43 72l39 13M65 60l18 11M38 100l29 2M237 52l29-23M254 59l24-11M209 46l8-22" stroke="#beb8af" stroke-width="2"/>
 <g transform="rotate(-8 145 116)">
-<g fill="#121212" stroke="#ff708a" stroke-width="2">
+<g fill="#121212" stroke="#ffe04b" stroke-width="2">
 <path d="M116 160l-17 39h31l13-27 10 26h29l-11-39z"/>
 <rect x="114" y="154" width="58" height="22" rx="6"/>
 </g>
 <path d="M127 106v-15h29v16" fill="#888"/>
 <path d="M125 104h33l28 20 27-32" fill="none" stroke="#333" stroke-width="22"/>
-<path d="M163 110l23 14 20-27" fill="none" stroke="#ff708a" stroke-width="4"/>
-<rect x="102" y="105" width="78" height="57" rx="9" fill="#ff4573"/>
+<path d="M163 110l23 14 20-27" fill="none" stroke="#ffe04b" stroke-width="4"/>
+<rect x="102" y="105" width="78" height="57" rx="9" fill="#ffe04b"/>
 <path d="M111 109h61v14h-61z" fill="#262626"/>
 <path d="M111 157h58l10-10v9l-6 6h-60z" fill="url(#dots)" stroke="none"/>
 <text x="142" y="149" font-family="monospace" font-weight="bold" font-size="23" text-anchor="middle" stroke="none">55</text>
 <g transform="rotate(4 135 65)">
-<rect x="80" y="42" width="117" height="43" rx="12" fill="#a89ae7"/>
-<path d="M90 43q3-14 22-17h58q16 0 19 17v40q0 17-22 17h-54Q90 100 90 84Z" fill="#ff4573"/>
+<rect x="80" y="42" width="117" height="43" rx="12" fill="#beb8af"/>
+<path d="M90 43q3-14 22-17h58q16 0 19 17v40q0 17-22 17h-54Q90 100 90 84Z" fill="#ffe04b"/>
 <path d="M99 89q40 8 84-5l-9 13h-65z" fill="url(#lines)" stroke="none"/>
-<path d="M104 37l59-4" stroke="#ffe067" stroke-width="4"/>
+<path d="M104 37l59-4" stroke="#ffe04b" stroke-width="4"/>
 <rect x="87" y="41" width="96" height="47" rx="11" fill="#101010"/>
 <rect x="100" y="48" width="74" height="32" rx="5" fill="#020202"/>
-<path d="M96 50q1-5 10-5h48" stroke="#ff9d65" fill="none" stroke-width="2"/>
-<path d="M118 59v11m28-11v11" stroke="#ffe067" stroke-width="8"/>
-<path d="M120 23h7m9 0h7m9 0h7" stroke="#ffc949" stroke-width="4"/>
+<path d="M96 50q1-5 10-5h48" stroke="#d9b99b" fill="none" stroke-width="2"/>
+<path d="M118 59v11m28-11v11" stroke="#ffe04b" stroke-width="8"/>
+<path d="M120 23h7m9 0h7m9 0h7" stroke="#f8f5f1" stroke-width="4"/>
 </g>
 <path d="M106 115l-20 26-22-24" fill="none" stroke="#090909" stroke-width="23"/>
 <path d="M104 114l-18 25-20-23" stroke="#666" fill="none" stroke-width="16"/>
 <use href="#mitt" transform="translate(62 112) scale(-.78 .78) rotate(28)"/>
 </g>
 <g transform="translate(224 112) rotate(18) scale(1.16)">
-  <path d="M-16 15l42 10-5 22-46-9z" fill="#ff9d65"/>
+  <path d="M-16 15l42 10-5 22-46-9z" fill="#d9b99b"/>
   <path d="M-20 32l38 8" stroke-width="6"/>
   <use href="#mitt"/>
 </g>
-<path d="M256 153l30 18m-24-31l23 6M46 148l-22 13" stroke="#ffc949"/>
+<path d="M256 153l30 18m-24-31l23 6M46 148l-22 13" stroke="#f8f5f1"/>
 
 </g>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
-<text class="name" x="19" y="220" fill="#ff708a" font-size="26" font-weight="700" letter-spacing="-.9">Arcade</text>
-<text class="caption" x="20" y="247" fill="#c4c3df" font-size="18">Phone-controlled games</text>
+<text class="name" x="19" y="220" fill="#ffe04b" font-size="26" font-weight="700" letter-spacing="-.9">Arcade</text>
+<text class="caption" x="20" y="247" fill="#beb8af" font-size="18">Phone-controlled games</text>
 </g>
-<path class="arrow" d="M282 218l17-17m-16 0h16v16" fill="none" stroke="#ff708a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="arrow" d="M282 218l17-17m-16 0h16v16" fill="none" stroke="#ffe04b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
