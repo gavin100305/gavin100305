@@ -19,8 +19,8 @@ export function weekClear(tiles, width, top, compact) {
   const art = [];
   const slot = i => center + (i-3)*pitch;
   const label = (x,y,content,style='') => `<text x="${x}" y="${y}" ${style}>${content}</text>`;
-  const caption = 'fill="#c4c3df" font-size="13" letter-spacing="1.4" font-weight="bold"';
-  const value = 'fill="#ffcf49" font-size="23" font-weight="bold"';
+  const caption = 'fill="#d3c9e6" font-size="13" letter-spacing="1.4" font-weight="bold"';
+  const value = 'fill="#ddcaff" font-size="23" font-weight="bold"';
   const lx = compact ? 25 : 34;
   const rx = width-lx;
   const line = y + (compact ? 60 : -7);
@@ -33,7 +33,7 @@ export function weekClear(tiles, width, top, compact) {
   }
   art.push('</g>');
   css.push(`@keyframes slots{0%,${percent(end-.2)},100%{opacity:1}${percent(end+.2)},${percent(end+2.5)}{opacity:${tiles.length%7 ? 1 : 0}}}`);
-  const score = (i,points) => label(lx,line+26,`<tspan fill="#ff7eb8">${String(i).padStart(2,'0')}</tspan><tspan fill="#aca8ce" font-size="16"> / ${batches}</tspan>`,value)
+  const score = (i,points) => label(lx,line+26,`<tspan fill="#bf9aff">${String(i).padStart(2,'0')}</tspan><tspan fill="#b7aaca" font-size="16"> / ${batches}</tspan>`,value)
     + label(rx,line+26,num(points),value+' text-anchor="end"');
   let points = 0;
   for(let g=0;g<=groups;g++) {
@@ -48,7 +48,7 @@ export function weekClear(tiles, width, top, compact) {
     points+=gain;
     if(batch.length===7){
       css.push(`@keyframes bank${g}{0%,${percent(time+.89)}{opacity:0;transform:translateY(0)}${percent(time+1.04)}{opacity:1}${percent(time+1.46)},100%{opacity:0;transform:translateY(-12px)}}`);
-      art.push(`<g style="animation:bank${g} ${duration}s linear infinite">${label(center,y+42,'+ '+gain+' contributions','text-anchor="middle" fill="#ff7eb8" font-size="14"')}</g>`);
+      art.push(`<g style="animation:bank${g} ${duration}s linear infinite">${label(center,y+42,'+ '+gain+' contributions','text-anchor="middle" fill="#bf9aff" font-size="14"')}</g>`);
     }
   }
   // A shared clock lets each launch land at its own time but clear in sync.
@@ -63,21 +63,21 @@ export function weekClear(tiles, width, top, compact) {
     const target=`translate(${dx}px,${dy}px)`;
     css.push(`@keyframes fly${i}{
 0%,${percent(launch)}{transform:${base};opacity:1;fill:${color}}
-${percent(launch+.12)}{transform:translate(${dx*.15}px,${dy*.45}px) scale(1.35);fill:#ffea6d}
-${percent(land)}{transform:${target} scale(3.15);fill:#57eaff}
-${percent(land+.07)},${percent(clear)}{transform:${target} scale(${size/11});opacity:1;fill:#57eaff}
+${percent(launch+.12)}{transform:translate(${dx*.15}px,${dy*.45}px) scale(1.35);fill:#f0e8ff}
+${percent(land)}{transform:${target} scale(3.15);fill:#cbaeff}
+${percent(land+.07)},${percent(clear)}{transform:${target} scale(${size/11});opacity:1;fill:#cbaeff}
 ${percent(clear+.17)}{transform:${target} scale(.1);opacity:0}
 ${percent(end+2.4)}{opacity:0;transform:${base};fill:${color}}
 ${percent(end+3.1)},100%{opacity:1;transform:${base};fill:${color}}}
 @keyframes digit${i}{0%,${percent(land-.035)}{visibility:hidden}${percent(land)}{visibility:visible}${percent(clear+.03)},100%{visibility:hidden}}`);
     art.push(`<g transform="translate(${x+5.5} ${row+5.5})"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" style="animation:fly${i} ${duration}s ease-in-out infinite"/></g>
-${label(slot(j),y+6,count,`fill="#08132a" font-weight="bold" font-size="16" text-anchor="middle" style="animation:digit${i} ${duration}s steps(1) infinite"`)}`);
+${label(slot(j),y+6,count,`fill="#190d30" font-weight="bold" font-size="16" text-anchor="middle" style="animation:digit${i} ${duration}s steps(1) infinite"`)}`);
   });
   const extra=tiles.length%7;
   const result = `${tiles.length} active days = ${batches} weeks${extra?' + '+extra+'d':''}`;
   css.push(`@keyframes result{0%,${percent(end)}{opacity:0}${percent(end+.35)},${percent(end+2)}{opacity:1}${percent(end+2.3)},100%{opacity:0}}`);
-  art.push(label(center,extra?y+37:y+6,result,`text-anchor="middle" font-weight="bold" fill="#53e5ff" font-size="15" style="animation:result ${duration}s linear infinite"`));
-  art.push(`</g><g class="still">${label(center,top+height/2,result,'fill="#ff7eb8" text-anchor="middle" font-size="16"')}</g>`);
+  art.push(label(center,extra?y+37:y+6,result,`text-anchor="middle" font-weight="bold" fill="#bf9aff" font-size="15" style="animation:result ${duration}s linear infinite"`));
+  art.push(`</g><g class="still">${label(center,top+height/2,result,'fill="#bf9aff" text-anchor="middle" font-size="16"')}</g>`);
   const styles = `<style>.game{display:none}
 @media(prefers-reduced-motion:no-preference){.game{display:inline}.still{display:none}.active{fill:#272727}}
 ${css.join('\n')}</style>`;
