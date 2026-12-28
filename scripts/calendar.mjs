@@ -51,53 +51,11 @@ for (const window of [7, 30, 365]) {
 const statsText = 'Public commits: ' + stats.map(({window,count}) => count + ' in ' + window + ' days').join(', ');
 console.log(statsText);
 
-// The cursor and weeks share one clock. The last few beats let the glow
-// settle before the next pass. On phones the cursor wraps to the lower grid.
-const beats = columns + 9;
-const beat = .23;
-const duration = beats * beat;
-const lead = 10;
-const pct = n => (100*n/beats).toFixed(4) + '%';
-const delay = week => ((week - beats - lead)*beat).toFixed(3) + 's';
-
-function scanStyle() {
-  const levels = ['#34463f','#55a78a','#66d8aa','#91f3c9','#e1fff2'];
-  return `<style>
-@media (prefers-reduced-motion:no-preference) {
-  .week rect {animation:light ${duration}s ease-out infinite;animation-delay:var(--start)}
-  .cursor {animation:move ${duration}s linear infinite;animation-delay:var(--start)}
-}
-${levels.map((color,i) => '.l'+i+'{--flash:'+color+'}').join('\n')}
-@keyframes light {
-  0%,100% {fill:var(--flash)}
-  ${pct(8)},${pct(beats-1.4)} {fill:var(--base)}
-}
-@keyframes move {
-  0% {opacity:1;transform:translateX(0)}
-  ${pct(columns-1)} {opacity:1;transform:translateX(${(columns-1)*step}px)}
-  ${pct(columns)},100% {opacity:0;transform:translateX(${columns*step}px)}
-}
-</style>`;
-}
-
-function cursor(start, length, y) {
-  return `<clipPath id="track${start}"><rect x="-3" y="-7" width="${length*step+3}" height="109"/></clipPath>
-<g transform="translate(${left} ${y})" clip-path="url(#track${start})">
-  <g class="cursor" opacity="0" style="--start:${delay(0)}">
-    <g transform="translate(${-start*step} 0)" fill="#9fffd6">
-      <rect x="-1.5" y="-2" width="14" height="99" rx="3" fill-opacity=".065" stroke="#8bdfbf" stroke-width="1"/>
-      <path d="M2 -6h7L5.5 -2zM2 101h7L5.5 97z"/>
-    </g>
-  </g>
-</g>`;
-}
-
 function calendar(compact) {
   const perRow = compact ? Math.ceil(columns/2) : columns;
   const width = left + perRow * step + 18;
   const height = compact ? 459 : 254;
-  const weeks = Array.from({length:columns}, () => []);
-  days.forEach(({date, count}, i) => {
+  const cells = days.map(({date, count}, i) => {
     const day = new Date(date);
     const week = Math.floor((i + offset)/7);
     const secondRow = compact && week >= columns - perRow;
@@ -106,19 +64,15 @@ function calendar(compact) {
     const y = row + 45 + day.getUTCDay()*step;
     const month = day.getUTCDate() === 1
       ? `<text x="${Math.min(x,width-34)}" y="${row+31}">${months.format(day)}</text>` : '';
-    const level = intensity(count);
-    weeks[week].push(`${month}<rect class="l${level}" style="--base:${colors[level]}" x="${x}" y="${y}" width="11" height="11" rx="2.5" fill="${colors[level]}"><title>${date} · ${count}</title></rect>`);
+    return `${month}<rect x="${x}" y="${y}" width="11" height="11" rx="2.5" fill="${colors[intensity(count)]}"><title>${date} · ${count}</title></rect>`;
   });
   const labels = ['Mon','Wed','Fri'].map((d,i)=>`<text x="16" y="${70+i*28}">${d}</text>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="${compact ? 16 : 14}">
 <title>${range}. ${summary}. Current streak: ${streak}. Longest streak: ${best}. ${statsText}.</title>
-${scanStyle()}
 <rect x=".5" y=".5" width="${width-1}" height="${height-1}" rx="12" fill="#101010" stroke="#393939"/>
 ${labels}
 ${compact ? '<g transform="translate(0 145)">'+labels+'</g>' : ''}
-${weeks.map((days,week) => `<g class="week" style="--start:${delay(week)}">${days.join('\n')}</g>`).join('\n')}
-${cursor(0, compact ? columns-perRow : columns, 45)}
-${compact ? cursor(columns-perRow, perRow, 190) : ''}
+${cells.join('\n')}
 <text x="${compact ? 16 : left}" y="${compact ? 315 : 173}" font-size="${compact ? 17 : 15}" fill="#eee">${summary}</text>
 <text x="${compact ? 16 : width/2}" text-anchor="${compact ? 'start' : 'middle'}" y="${compact ? 340 : 173}">Streak: ${streak}d · Best: ${best}d</text>
 <g transform="translate(${width-175} ${compact ? 340 : 173})">
