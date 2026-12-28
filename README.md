@@ -25,6 +25,20 @@ I study computer engineering and build software for the web and macOS. I care ab
 
 </details>
 
+**GitHub activity**
+
+<img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions.">
+
+**Recent pushes**
+
+<!-- activity -->
+
+- 27 Dec · **arcade** [![View commit](public/open.svg)](https://github.com/gavin100305/arcade/commit/d368cc58db319e9d415b6113a9157749d950fb7a) · Replace empty room counts and screen labels with Solo guidance and test phone routing
+- 27 Dec · **Portfolio** [![View commit](public/open.svg)](https://github.com/gavin100305/Portfolio/commit/70422206c7e51ffc0dbaacb4041386b07cd325b9) · Replace the portfolio résumé with Gavin Soares’s updated CV
+- 19 Dec · **rowgrain** [![View commit](public/open.svg)](https://github.com/gavin100305/rowgrain/commit/f4eae691d221f100a314a1804a683151ffb84168) · Animate the Rowgrain wordmark into the header and reveal the original hero
+
+<!-- end activity -->
+
 ---
 
 [![Portfolio](public/portfolio.svg)](https://gavin-soares.vercel.app/) [![Résumé](public/resume.svg)](https://gavin-soares.vercel.app/documents/gavin-soares-resume.pdf) [![LinkedIn](public/linkedin.svg)](https://www.linkedin.com/in/gavin-soares-a2a54728b/) [![Email](public/email.svg)](mailto:gavinsoares200510@gmail.com)
