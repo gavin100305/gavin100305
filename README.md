@@ -2,7 +2,7 @@
 
 Hey, I’m Gavin. I study computer engineering and build things for the web and macOS. I’ve turned phones into game controllers and built a working record player in React.
 
-**Things I’ve built**
+#### Things I’ve built
 
 <table>
   <tr>
@@ -35,14 +35,14 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
   </tr>
 </table>
 
-**Tech stack**
+#### Tech stack
 
 <picture>
   <source media="(max-width: 600px)" srcset="public/stack-mobile.svg">
   <img src="public/stack.svg" width="100%" alt="Tech stack featuring TypeScript, React, Next.js, Three.js, Swift, Python, Node.js, FastAPI, PostgreSQL, Supabase, Git and Docker">
 </picture>
 
-**GitHub activity**
+#### GitHub activity
 
 Each tile is a day I contributed. Seven active days clear a row, and the score adds up their contributions.
 
@@ -56,7 +56,7 @@ Each tile is a day I contributed. Seven active days clear a row, and the score a
   <img src="public/graphs.svg" width="100%" alt="Monthly contributions over the last 12 calendar months and language usage by bytes in public repositories, excluding forks.">
 </picture>
 
-**Recent pushes**
+#### Recent pushes
 
 <!-- activity -->
 
