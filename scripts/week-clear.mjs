@@ -29,7 +29,7 @@ export function weekClear(tiles, width, top, compact) {
     ${label(rx,line,'CONTRIBUTIONS',caption+' text-anchor="end"')}`);
   art.push('<g style="animation:slots '+duration+'s linear infinite">');
   for (let i=0;i<7;i++) {
-    art.push(`<rect x="${slot(i)-size/2}" y="${y-size/2}" width="${size}" height="${size}" rx="6" stroke="#454545" fill="#191919"/>`);
+    art.push(`<rect x="${slot(i)-size/2}" y="${y-size/2}" width="${size}" height="${size}" stroke="#454545" fill="#191919"/>`);
   }
   art.push('</g>');
   css.push(`@keyframes slots{0%,${percent(end-.2)},100%{opacity:1}${percent(end+.2)},${percent(end+2.5)}{opacity:${tiles.length%7 ? 1 : 0}}}`);
@@ -70,7 +70,7 @@ ${percent(clear+.17)}{transform:${target} scale(.1);opacity:0}
 ${percent(end+2.4)}{opacity:0;transform:${base};fill:${color}}
 ${percent(end+3.1)},100%{opacity:1;transform:${base};fill:${color}}}
 @keyframes digit${i}{0%,${percent(land-.035)}{visibility:hidden}${percent(land)}{visibility:visible}${percent(clear+.03)},100%{visibility:hidden}}`);
-    art.push(`<g transform="translate(${x+5.5} ${row+5.5})"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" style="animation:fly${i} ${duration}s ease-in-out infinite"/></g>
+    art.push(`<g transform="translate(${x+5.5} ${row+5.5})"><rect x="-5.5" y="-5.5" width="11" height="11" style="animation:fly${i} ${duration}s ease-in-out infinite"/></g>
 ${label(slot(j),y+6,count,`fill="#071d10" font-weight="bold" font-size="16" text-anchor="middle" style="animation:digit${i} ${duration}s steps(1) infinite"`)}`);
   });
   const extra=tiles.length%7;

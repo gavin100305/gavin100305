@@ -9,7 +9,7 @@
 }
 @keyframes turn{0%{visibility:visible}0.46296296%,100%{visibility:hidden}}
 </style>
-<rect width="1200" height="400" rx="18" fill="#080808"/>
+<rect width="1200" height="400" fill="#080808"/>
 <text x="67" y="201" fill="#ffffff" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="92" letter-spacing="-5">Gavin Soares</text>
 <text x="73" y="263" fill="#c4c3df" font-family="monospace" font-size="28">Full-stack developer  ·  Mumbai, IN</text>
 <g class="knot" fill="#49e6ff" transform="translate(770 31)" xml:space="preserve">

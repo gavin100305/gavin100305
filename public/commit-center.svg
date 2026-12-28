@@ -3,7 +3,7 @@
 <style>
 @media(max-width:160px){.sha{display:none}.repo{font-size:30px}.date{font-size:28px}}
 </style>
-<rect x=".75" y=".75" width="294.5" height="170.5" rx="14" fill="#101010" stroke="#393939" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="294.5" height="170.5" fill="#101010" stroke="#393939" stroke-width="1.5"/>
 <g fill="none" stroke="#a89ae7" stroke-width="3">
   <path d="M-1 68 H298"/>
 <path d="M32 68 C75 68 73 94 115 94 Q148 94 148 68" stroke="#8352da"/>

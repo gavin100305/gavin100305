@@ -42,7 +42,7 @@ function languages() {
 
 const label = (x,y,text,attrs='') => `<text x="${x}" y="${y}" ${attrs}>${text}</text>`;
 function panel(title, subtitle, chart) {
-  return `<rect x=".5" y=".5" width="399" height="227" rx="12" fill="#101010" stroke="#393939"/>
+  return `<rect x=".5" y=".5" width="399" height="227" fill="#101010" stroke="#393939"/>
   ${label(20,31,title,'font-size="19" font-weight="bold"')}
   ${label(20,53,subtitle,'fill="#bcbcbc" font-size="14"')}
   ${chart}`;
@@ -60,7 +60,7 @@ function activity(days) {
     const x = 35 + i*30;
     const height = count ? Math.max(2, 98*count/peak) : 0;
     const name = new Date(month+'-01').toLocaleString('en',{month:'short',timeZone:'UTC'});
-    return `<rect x="${x-9}" y="${184-height}" width="18" height="${height}" rx="3" fill="${count===peak?'#86f7a9':'#38c971'}"/>
+    return `<rect x="${x-9}" y="${184-height}" width="18" height="${height}" fill="${count===peak?'#86f7a9':'#38c971'}"/>
       ${label(x,177-height,count)}${label(x,206,name,'fill="#bcbcbc"')}`;
   });
   return panel('Monthly contributions', 'Through ' + days.at(-1).date,
