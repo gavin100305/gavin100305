@@ -1,12 +1,34 @@
 <img src="public/header.svg" width="100%" alt="Gavin Soares — Full-stack developer in Mumbai. A rotating ASCII knot.">
 
-I study computer engineering and build software for the web and macOS. I care about the little things, like how a switch clicks or how a kart handles a corner.
+Hey, I’m Gavin. I study computer engineering and build things for the web and macOS. I’ve turned phones into game controllers and built a working record player in React.
 
-**Selected repositories**
+<details>
+<summary>How does the knot up top work?</summary>
 
-- **Arcade** [![Open Arcade on GitHub](public/open.svg)](https://github.com/gavin100305/arcade) · Host multiplayer games on a laptop and turn phones into controllers.
-- **Rowgrain** [![Open Rowgrain on GitHub](public/open.svg)](https://github.com/gavin100305/rowgrain) · Explore spreadsheets and spot missing data without uploading your files.
-- **Skeuomorphism UI** [![Open Skeuomorphism UI on GitHub](public/open.svg)](https://github.com/gavin100305/skeuomorphism-lib) · React and React Native components inspired by physical controls.
+It’s a trefoil knot drawn with text. A Python script places 420 overlapping spheres along a curve, then works out which surface is closest at each character position. Deep shadows get a dot. The brightest spots get an `@`.
+
+The fun part is the symmetry. After a third of a turn the knot looks exactly the same, so 216 frames are enough for a seamless loop.
+
+**Source code** [![Read the knot generator](public/open.svg)](scripts/knot.py)
+
+</details>
+
+**Things I’ve built**
+
+<p align="center">
+  <a href="https://github.com/gavin100305/arcade"><img width="32%" src="public/arcade.svg" alt="Arcade — multiplayer games you control with your phone"></a>
+  <a href="https://github.com/gavin100305/rowgrain"><img width="32%" src="public/rowgrain.svg" alt="Rowgrain — explore spreadsheets locally in your browser"></a>
+  <a href="https://github.com/gavin100305/skeuomorphism-lib"><img width="32%" src="public/skeuomorphism.svg" alt="Skeuomorphism UI — tactile React and React Native components"></a>
+</p>
+
+<details>
+<summary>Try the demos</summary>
+
+- **Arcade** [![Play Arcade](public/open.svg)](https://grabarcade.vercel.app/games/football) · Try a penalty shootout. Curve your swipe on the phone to bend the ball around the keeper.
+- **Rowgrain** [![Open Rowgrain](public/open.svg)](https://rowgrain.vercel.app/) · Open a chart and see the sample rows behind it. Your file stays in the browser.
+- **Skeuomorphism UI** [![Open Skeuomorphism UI](public/open.svg)](https://skeuomorphismui.vercel.app/docs/vinyl-player) · Choose a record in the vinyl player and drop the needle to play it.
+
+</details>
 
 **Tech stack**
 
@@ -32,7 +54,8 @@ I study computer engineering and build software for the web and macOS. I care ab
   <img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions.">
 </picture>
 
-**Recent pushes**
+<details>
+<summary>Recent pushes</summary>
 
 <!-- activity -->
 
@@ -41,6 +64,8 @@ I study computer engineering and build software for the web and macOS. I care ab
 - 19 Dec · **rowgrain** [![View commit](public/open.svg)](https://github.com/gavin100305/rowgrain/commit/f4eae691d221f100a314a1804a683151ffb84168) · Animate the Rowgrain wordmark into the header and reveal the original hero
 
 <!-- end activity -->
+
+</details>
 
 ---
 

@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266">
 <title>Arcade · Phone-controlled games</title>
+<style>
+  @media (max-width: 179px) {
+    .caption, .arrow {display:none}
+    .name {font-size:38px;transform:translateY(16px)}
+  }
+</style>
 <defs>
   <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#111"/><circle cx="3" cy="3" r="1.1" fill="#111"/></pattern>
   <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="1.4" height="4" fill="#181818"/></pattern>
@@ -57,8 +63,8 @@
 </g>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="19" y="220" fill="#fafafa" font-size="26" font-weight="700" letter-spacing="-.9">Arcade</text>
-<text x="20" y="247" fill="#bcbcbc" font-size="18">Phone-controlled games</text>
+<text class="name" x="19" y="220" fill="#fafafa" font-size="26" font-weight="700" letter-spacing="-.9">Arcade</text>
+<text class="caption" x="20" y="247" fill="#bcbcbc" font-size="18">Phone-controlled games</text>
 </g>
-<path d="M282 218l17-17m-16 0h16v16" fill="none" stroke="#ddd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="arrow" d="M282 218l17-17m-16 0h16v16" fill="none" stroke="#ddd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
