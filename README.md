@@ -71,8 +71,8 @@ Each tile is a day I contributed. Seven active days clear a row, and the score a
 ---
 
 <p align="center">
-  <a href="https://gavin-soares.vercel.app/"><img src="public/portfolio.svg" alt="Portfolio"></a>
-  <a href="https://gavin-soares.vercel.app/documents/gavin-soares-resume.pdf"><img src="public/resume.svg" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/gavin-soares-a2a54728b/"><img src="public/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:gavinsoares200510@gmail.com"><img src="public/email.svg" alt="Email"></a>
+  <a href="https://gavin-soares.vercel.app/">Portfolio</a> ·
+  <a href="https://gavin-soares.vercel.app/documents/gavin-soares-resume.pdf">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/gavin-soares-a2a54728b/">LinkedIn</a> ·
+  <a href="mailto:gavinsoares200510@gmail.com">Email</a>
 </p>
