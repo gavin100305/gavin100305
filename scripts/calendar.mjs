@@ -1,5 +1,4 @@
 // This public endpoint is the GitHub calendar used by the portfolio.
-import { runner } from './runner.mjs';
 import assert from 'node:assert/strict';
 import { writeFile } from 'node:fs/promises';
 
@@ -68,5 +67,4 @@ ${colors.map((c,i)=>`<rect x="${40+i*15}" y="-11" width="11" height="11" rx="2.5
 
 await writeFile(new URL('../public/calendar.svg', import.meta.url), calendar(false));
 await writeFile(new URL('../public/calendar-mobile.svg', import.meta.url), calendar(true));
-await writeFile(new URL('../public/runner.svg', import.meta.url), runner(days, offset, step));
 console.log(range, summary);

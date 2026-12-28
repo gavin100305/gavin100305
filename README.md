@@ -42,6 +42,6 @@ I study computer engineering and build software for the web and macOS. I care ab
 
 <!-- end activity -->
 
-<img src="public/runner.svg" width="100%" alt="A pixel runner jumping over the past year’s weekly contribution totals.">
+---
 
 [![Portfolio](public/portfolio.svg)](https://gavin-soares.vercel.app/) [![Résumé](public/resume.svg)](https://gavin-soares.vercel.app/documents/gavin-soares-resume.pdf) [![LinkedIn](public/linkedin.svg)](https://www.linkedin.com/in/gavin-soares-a2a54728b/) [![Email](public/email.svg)](mailto:gavinsoares200510@gmail.com)
