@@ -10,9 +10,7 @@
   <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#111"/><circle cx="3" cy="3" r="1.1" fill="#111"/></pattern>
   <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="1.4" height="4" fill="#181818"/></pattern>
   <pattern id="field" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".95" fill="#444"/></pattern>
-  <linearGradient id="metal" x2="0.7" y2="1"><stop stop-color="#ff99e9"/><stop offset=".45" stop-color="#a35aff"/><stop offset="1" stop-color="#54239b"/></linearGradient>
   <clipPath id="area"><rect x="1" y="1" width="318" height="190" rx="15"/></clipPath>
-  <linearGradient id="edge"><stop stop-color="#555"/><stop offset=".32" stop-color="#bd8aff"/><stop offset=".8" stop-color="#666"/><stop offset="1" stop-color="#c29fff"/></linearGradient>
 </defs>
 <rect x=".7" y=".7" width="318.6" height="264.6" rx="15" fill="#101010" stroke="#3a3a3a" stroke-width="1.4"/>
 <g clip-path="url(#area)">
@@ -76,7 +74,7 @@
 
 <ellipse cy="5" rx="76" ry="54" fill="#111" stroke="#080808" stroke-width="7"/>
 <ellipse cy="3" rx="73" ry="52" fill="#121212" stroke="#c29fff" stroke-width="1.4"/>
-<path d="M-67 -29v31a67 49 0 0 0 134 0v-31" fill="url(#edge)"/>
+<path d="M-67 -29v31a67 49 0 0 0 134 0v-31" fill="#54239b"/>
 <path d="M65.9 -22.4v27" stroke="#151515" stroke-width="0.8"/>
 <path d="M65.4 -18.4v27" stroke="#151515" stroke-width="0.8"/>
 <path d="M64.5 -14.5v27" stroke="#151515" stroke-width="0.8"/>
@@ -117,7 +115,7 @@
 <path d="M-65.9 -22.4v27" stroke="#151515" stroke-width="0.8"/>
 
 <ellipse cy="-28" rx="67" ry="50" fill="#c29fff" stroke-width="2"/>
-<ellipse cy="-31" rx="66" ry="48" fill="url(#metal)" stroke="#f984ff" stroke-width="1.6"/>
+<ellipse cy="-31" rx="66" ry="48" fill="#a35aff" stroke="#f984ff" stroke-width="1.6"/>
 <ellipse cy="-31" rx="60" ry="44" fill="none" stroke="#484848" stroke-width="1"/>
 <ellipse cy="-31" rx="2" ry="1.4" fill="none" stroke="#171717" stroke-width=".55" opacity=".52"/>
 <ellipse cy="-31" rx="4" ry="2.9" fill="none" stroke="#171717" stroke-width=".55" opacity=".52"/>

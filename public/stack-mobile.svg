@@ -3,8 +3,6 @@
 <!-- Logos from Simple Icons v16.42.0 (CC0) -->
 <defs>
 <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".85" fill="#232323"/></pattern>
-<linearGradient id="silver" x2=".6" y2="1"><stop stop-color="#53e5ff"/><stop offset=".4" stop-color="#a89ae7"/><stop offset=".72" stop-color="#ba8aff"/><stop offset="1" stop-color="#777"/></linearGradient>
-<linearGradient id="silicon" x2=".45" y2="1"><stop stop-color="#424242"/><stop offset=".6" stop-color="#171717"/><stop offset="1" stop-color="#282828"/></linearGradient>
 </defs>
 
 <style>
@@ -38,7 +36,7 @@
 <path d="M4 34 L0.0 40 H55 V144 H0" fill="none" pathLength="1" class="signal" style="animation-delay:-6.70s"/>
 <path d="M24 34 L61.9 40 H174 V144 H119" fill="none" stroke="#454545" stroke-width="1.4"/>
 <path d="M24 34 L61.9 40 H174 V144 H119" fill="none" pathLength="1" class="signal" style="animation-delay:-7.37s"/>
-<g transform="scale(0.48)" opacity=".84"><g transform="rotate(0)" fill="url(#silver)">
+<g transform="scale(0.48)" opacity=".84"><g transform="rotate(0)" fill="#bd8aff">
 <rect x="-56.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-47.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-38.5" y="62" width="5" height="16" rx="1.4"/>
@@ -53,7 +51,7 @@
 <rect x="42.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="51.5" y="62" width="5" height="16" rx="1.4"/>
 </g>
-<g transform="rotate(90)" fill="url(#silver)">
+<g transform="rotate(90)" fill="#bd8aff">
 <rect x="-56.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-47.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-38.5" y="62" width="5" height="16" rx="1.4"/>
@@ -68,7 +66,7 @@
 <rect x="42.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="51.5" y="62" width="5" height="16" rx="1.4"/>
 </g>
-<g transform="rotate(180)" fill="url(#silver)">
+<g transform="rotate(180)" fill="#bd8aff">
 <rect x="-56.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-47.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-38.5" y="62" width="5" height="16" rx="1.4"/>
@@ -83,7 +81,7 @@
 <rect x="42.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="51.5" y="62" width="5" height="16" rx="1.4"/>
 </g>
-<g transform="rotate(270)" fill="url(#silver)">
+<g transform="rotate(270)" fill="#bd8aff">
 <rect x="-56.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-47.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="-38.5" y="62" width="5" height="16" rx="1.4"/>
@@ -98,9 +96,9 @@
 <rect x="42.5" y="62" width="5" height="16" rx="1.4"/>
 <rect x="51.5" y="62" width="5" height="16" rx="1.4"/>
 </g>
-<rect x="-65" y="-65" width="130" height="130" rx="12" fill="url(#silicon)" stroke="url(#silver)" stroke-width="2"/>
+<rect x="-65" y="-65" width="130" height="130" rx="12" fill="#202026" stroke="#bd8aff" stroke-width="2"/>
 <rect x="-56" y="-56" width="112" height="112" rx="8" fill="#111" stroke="#666"/>
-<rect x="-52" y="-52" width="104" height="104" rx="6" fill="url(#silicon)" stroke="#484848"/>
+<rect x="-52" y="-52" width="104" height="104" rx="6" fill="#202026" stroke="#484848"/>
 <circle cx="-43" cy="-42" r="3" fill="#90dfff"/>
 <text text-anchor="middle" y="36" font-size="9" letter-spacing="2" font-family="monospace" fill="#c2c0e3">100305</text></g>
 <g transform="translate(-119 -77)">

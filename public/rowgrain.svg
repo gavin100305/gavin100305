@@ -10,7 +10,6 @@
   <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#111"/><circle cx="3" cy="3" r="1.1" fill="#111"/></pattern>
   <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="1.4" height="4" fill="#181818"/></pattern>
   <pattern id="field" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".95" fill="#444"/></pattern>
-  <linearGradient id="metal" x2="0.7" y2="1"><stop stop-color="#91ffff"/><stop offset=".45" stop-color="#20bfff"/><stop offset="1" stop-color="#284bb7"/></linearGradient>
   <clipPath id="area"><rect x="1" y="1" width="318" height="190" rx="15"/></clipPath>
 
 </defs>
