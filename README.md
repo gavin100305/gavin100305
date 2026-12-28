@@ -30,6 +30,11 @@ Each tile is a day I contributed. Seven active days clear a row, and the score a
   <img src="public/calendar.svg" width="100%" alt="GitHub contribution calendar for the past year, with active days and streaks. Brighter squares mean more contributions. Includes public commits authored in the last 7, 30 and 365 days.">
 </picture>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="public/graphs-mobile.svg">
+  <img src="public/graphs.svg" width="100%" alt="Monthly contributions over the last 12 calendar months and language usage by bytes in public repositories, excluding forks.">
+</picture>
+
 **Recent pushes**
 
 <!-- activity -->
