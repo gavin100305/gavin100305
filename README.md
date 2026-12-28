@@ -18,7 +18,7 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
 
 <picture>
   <source media="(max-width: 600px)" srcset="public/stack-mobile.svg">
-  <img src="public/stack.svg" width="100%" alt="Languages — TypeScript, JavaScript, Python, Swift, C++, SQL. Web — React, Next.js, Three.js, Tailwind CSS, HTML, CSS. Native — React Native, Expo, SwiftUI. Backend — Node.js, Express, FastAPI, Django. Storage — PostgreSQL, MongoDB, Supabase, Firebase. Data &amp; ML — NumPy, pandas, scikit-learn, PyTorch, TensorFlow, Jupyter. Tools — Git, Docker, AWS, Vercel, Postman">
+  <img src="public/stack.svg" width="100%" alt="GS circuit board connecting TypeScript, React, Next.js, Three.js, Swift, Python, Node.js, FastAPI, PostgreSQL, Supabase, Git and Docker">
 </picture>
 
 **GitHub activity**
