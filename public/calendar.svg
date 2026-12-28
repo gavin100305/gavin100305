@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 282" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="15">
 <title>28 Dec 2025 – 28 Dec 2026. Contributions: 2,055. Active days: 161. Current streak: 4 days. Longest streak: 21 days</title>
-<rect x=".5" y=".5" width="799" height="281" rx="12" fill="#101010" stroke="#393939"/>
+<rect x=".5" y=".5" width="799" height="369" rx="12" fill="#101010" stroke="#393939"/>
 <g transform="translate(32 0)">
   <text y="46" font-size="30" font-weight="bold" fill="#fafafa">2,055</text>
   <text y="70" font-size="17">Contributions</text>
@@ -384,12 +384,320 @@
 <rect x="744.5" y="217" width="11" height="11" rx="2" fill="#fafafa"><title>2026-12-26 · 75</title></rect>
 <rect x="758.5" y="133" width="11" height="11" rx="2" fill="#fafafa"><title>2026-12-27 · 69</title></rect>
 <rect x="758.5" y="147" width="11" height="11" rx="2" fill="#fafafa"><title>2026-12-28 · 60</title></rect>
-<text x="31" y="260">28 Dec 2025 – 28 Dec 2026</text>
-<text x="581" y="260">Less</text>
-<rect x="628" y="249" width="12" height="12" rx="2" fill="#282828"/>
-<rect x="645" y="249" width="12" height="12" rx="2" fill="#575757"/>
-<rect x="662" y="249" width="12" height="12" rx="2" fill="#8a8a8a"/>
-<rect x="679" y="249" width="12" height="12" rx="2" fill="#bebebe"/>
-<rect x="696" y="249" width="12" height="12" rx="2" fill="#fafafa"/>
-<text x="725" y="260">More</text>
+<style>
+@media(prefers-reduced-motion:no-preference){
+  #runner{animation:run 14s linear -2.25s infinite}
+  #stride{animation:stride .34s steps(1) infinite}
+  #scarf{animation:trail .17s steps(1) infinite}
+}
+@keyframes run{
+0.000%{transform:translate(-35.00px,0px)}
+0.493%{transform:translate(-31.00px,-5.62px)}
+0.985%{transform:translate(-27.00px,-10.64px)}
+1.478%{transform:translate(-23.00px,-15.05px)}
+1.970%{transform:translate(-19.00px,-18.85px)}
+2.463%{transform:translate(-15.00px,-22.04px)}
+2.956%{transform:translate(-11.00px,-24.62px)}
+3.079%{transform:translate(-10.00px,-25.17px)}
+3.571%{transform:translate(-6.00px,-27px)}
+4.064%{transform:translate(-2.00px,-28.21px)}
+4.557%{transform:translate(2.00px,-28.82px)}
+4.803%{transform:translate(4.00px,-28.9px)}
+5.296%{transform:translate(8.00px,-28.59px)}
+5.788%{transform:translate(12.00px,-27.68px)}
+6.281%{transform:translate(16.00px,-26.16px)}
+6.527%{transform:translate(18.00px,-25.17px)}
+6.897%{transform:translate(21.00px,-23.41px)}
+7.389%{transform:translate(25.00px,-20.52px)}
+7.882%{transform:translate(29.00px,-17.02px)}
+8.251%{transform:translate(32.00px,-14px)}
+8.621%{transform:translate(35.00px,-17.24px)}
+9.113%{transform:translate(39.00px,-21.03px)}
+9.606%{transform:translate(43.00px,-24.22px)}
+9.975%{transform:translate(46.00px,-26.21px)}
+10.345%{transform:translate(49.00px,-27.85px)}
+10.837%{transform:translate(53.00px,-29.52px)}
+11.330%{transform:translate(57.00px,-30.57px)}
+11.700%{transform:translate(60.00px,-30.97px)}
+12.069%{transform:translate(63.00px,-31.02px)}
+12.562%{transform:translate(67.00px,-30.55px)}
+13.054%{transform:translate(71.00px,-29.48px)}
+13.424%{transform:translate(74.00px,-28.28px)}
+13.793%{transform:translate(77.00px,-26.73px)}
+14.286%{transform:translate(81.00px,-24.14px)}
+14.778%{transform:translate(85.00px,-20.94px)}
+15.148%{transform:translate(88.00px,-18.14px)}
+15.517%{transform:translate(91.00px,-15px)}
+16.010%{transform:translate(95.00px,-19.49px)}
+16.502%{transform:translate(99.00px,-23.37px)}
+16.872%{transform:translate(102.00px,-25.88px)}
+17.241%{transform:translate(105.00px,-28.05px)}
+17.734%{transform:translate(109.00px,-30.41px)}
+18.227%{transform:translate(113.00px,-32.17px)}
+18.596%{transform:translate(116.00px,-33.08px)}
+18.966%{transform:translate(119.00px,-33.66px)}
+19.458%{transform:translate(123.00px,-33.89px)}
+19.951%{transform:translate(127.00px,-33.52px)}
+20.320%{transform:translate(130.00px,-32.84px)}
+20.690%{transform:translate(133.00px,-31.82px)}
+21.182%{transform:translate(137.00px,-29.92px)}
+21.675%{transform:translate(141.00px,-27.42px)}
+22.044%{transform:translate(144.00px,-25.14px)}
+22.414%{transform:translate(147.00px,-22.52px)}
+22.906%{transform:translate(151.00px,-18.5px)}
+23.399%{transform:translate(155.00px,-13.87px)}
+23.768%{transform:translate(158.00px,-10px)}
+24.138%{transform:translate(161.00px,-13.24px)}
+24.631%{transform:translate(165.00px,-17.03px)}
+25.123%{transform:translate(169.00px,-20.22px)}
+25.493%{transform:translate(172.00px,-22.21px)}
+25.862%{transform:translate(175.00px,-23.85px)}
+26.355%{transform:translate(179.00px,-25.52px)}
+26.847%{transform:translate(183.00px,-26.57px)}
+27.217%{transform:translate(186.00px,-26.97px)}
+27.586%{transform:translate(189.00px,-27.02px)}
+28.079%{transform:translate(193.00px,-26.55px)}
+28.571%{transform:translate(197.00px,-25.48px)}
+28.941%{transform:translate(200.00px,-24.28px)}
+29.310%{transform:translate(203.00px,-22.73px)}
+29.803%{transform:translate(207.00px,-20.14px)}
+30.296%{transform:translate(211.00px,-16.94px)}
+30.665%{transform:translate(214.00px,-14.14px)}
+31.034%{transform:translate(217.00px,-11px)}
+31.527%{transform:translate(221.00px,-15.61px)}
+32.020%{transform:translate(225.00px,-19.61px)}
+32.389%{transform:translate(228.00px,-22.21px)}
+32.759%{transform:translate(231.00px,-24.47px)}
+33.251%{transform:translate(235.00px,-26.95px)}
+33.744%{transform:translate(239.00px,-28.82px)}
+34.113%{transform:translate(242.00px,-29.83px)}
+34.483%{transform:translate(245.00px,-30.49px)}
+34.975%{transform:translate(249.00px,-30.85px)}
+35.468%{transform:translate(253.00px,-30.59px)}
+35.837%{transform:translate(256.00px,-30px)}
+36.207%{transform:translate(259.00px,-29.07px)}
+36.700%{transform:translate(263.00px,-27.29px)}
+37.192%{transform:translate(267.00px,-24.91px)}
+37.562%{transform:translate(270.00px,-22.72px)}
+37.931%{transform:translate(273.00px,-20.2px)}
+38.424%{transform:translate(277.00px,-16.29px)}
+38.916%{transform:translate(281.00px,-11.78px)}
+39.286%{transform:translate(284.00px,-8px)}
+39.655%{transform:translate(287.00px,-11.14px)}
+40.148%{transform:translate(291.00px,-14.8px)}
+40.640%{transform:translate(295.00px,-17.85px)}
+41.010%{transform:translate(298.00px,-19.73px)}
+41.379%{transform:translate(301.00px,-21.28px)}
+41.872%{transform:translate(305.00px,-22.81px)}
+42.365%{transform:translate(309.00px,-23.73px)}
+42.734%{transform:translate(312.00px,-24.02px)}
+43.103%{transform:translate(315.00px,-23.97px)}
+43.596%{transform:translate(319.00px,-23.37px)}
+44.089%{transform:translate(323.00px,-22.16px)}
+44.458%{transform:translate(326.00px,-20.85px)}
+44.828%{transform:translate(329.00px,-19.21px)}
+45.320%{transform:translate(333.00px,-16.48px)}
+45.813%{transform:translate(337.00px,-13.14px)}
+46.182%{transform:translate(340.00px,-10.24px)}
+46.552%{transform:translate(343.00px,-7px)}
+47.044%{transform:translate(347.00px,-12.03px)}
+47.537%{transform:translate(351.00px,-16.45px)}
+47.906%{transform:translate(354.00px,-19.36px)}
+48.276%{transform:translate(357.00px,-21.93px)}
+48.768%{transform:translate(361.00px,-24.83px)}
+49.261%{transform:translate(365.00px,-27.12px)}
+49.631%{transform:translate(368.00px,-28.44px)}
+50.000%{transform:translate(371.00px,-29.42px)}
+50.493%{transform:translate(375.00px,-30.19px)}
+50.985%{transform:translate(379.00px,-30.35px)}
+51.355%{transform:translate(382.00px,-30.08px)}
+51.724%{transform:translate(385.00px,-29.46px)}
+52.217%{transform:translate(389.00px,-28.1px)}
+52.709%{transform:translate(393.00px,-26.14px)}
+53.079%{transform:translate(396.00px,-24.26px)}
+53.448%{transform:translate(399.00px,-22.05px)}
+53.941%{transform:translate(403.00px,-18.56px)}
+54.433%{transform:translate(407.00px,-14.47px)}
+54.803%{transform:translate(410.00px,-11px)}
+55.172%{transform:translate(413.00px,-14.14px)}
+55.665%{transform:translate(417.00px,-17.8px)}
+56.158%{transform:translate(421.00px,-20.85px)}
+56.527%{transform:translate(424.00px,-22.73px)}
+56.897%{transform:translate(427.00px,-24.28px)}
+57.389%{transform:translate(431.00px,-25.81px)}
+57.882%{transform:translate(435.00px,-26.73px)}
+58.251%{transform:translate(438.00px,-27.02px)}
+58.621%{transform:translate(441.00px,-26.97px)}
+59.113%{transform:translate(445.00px,-26.37px)}
+59.606%{transform:translate(449.00px,-25.16px)}
+59.975%{transform:translate(452.00px,-23.85px)}
+60.345%{transform:translate(455.00px,-22.21px)}
+60.837%{transform:translate(459.00px,-19.48px)}
+61.330%{transform:translate(463.00px,-16.14px)}
+61.700%{transform:translate(466.00px,-13.24px)}
+62.069%{transform:translate(469.00px,-10px)}
+62.562%{transform:translate(473.00px,-14.97px)}
+63.054%{transform:translate(477.00px,-19.33px)}
+63.424%{transform:translate(480.00px,-22.2px)}
+63.793%{transform:translate(483.00px,-24.72px)}
+64.286%{transform:translate(487.00px,-27.56px)}
+64.778%{transform:translate(491.00px,-29.8px)}
+65.148%{transform:translate(494.00px,-31.07px)}
+65.517%{transform:translate(497.00px,-32px)}
+66.010%{transform:translate(501.00px,-32.71px)}
+66.502%{transform:translate(505.00px,-32.82px)}
+66.872%{transform:translate(508.00px,-32.49px)}
+67.241%{transform:translate(511.00px,-31.83px)}
+67.734%{transform:translate(515.00px,-30.41px)}
+68.227%{transform:translate(519.00px,-28.39px)}
+68.596%{transform:translate(522.00px,-26.47px)}
+68.966%{transform:translate(525.00px,-24.21px)}
+69.458%{transform:translate(529.00px,-20.67px)}
+69.951%{transform:translate(533.00px,-16.51px)}
+70.320%{transform:translate(536.00px,-13px)}
+70.690%{transform:translate(539.00px,-16.65px)}
+71.182%{transform:translate(543.00px,-20.98px)}
+71.675%{transform:translate(547.00px,-24.71px)}
+72.044%{transform:translate(550.00px,-27.11px)}
+72.414%{transform:translate(553.00px,-29.16px)}
+72.906%{transform:translate(557.00px,-31.37px)}
+73.399%{transform:translate(561.00px,-32.96px)}
+73.768%{transform:translate(564.00px,-33.76px)}
+74.138%{transform:translate(567.00px,-34.22px)}
+74.631%{transform:translate(571.00px,-34.3px)}
+75.123%{transform:translate(575.00px,-33.77px)}
+75.493%{transform:translate(578.00px,-32.97px)}
+75.862%{transform:translate(581.00px,-31.83px)}
+76.355%{transform:translate(585.00px,-29.78px)}
+76.847%{transform:translate(589.00px,-27.13px)}
+77.217%{transform:translate(592.00px,-24.73px)}
+77.586%{transform:translate(595.00px,-22px)}
+78.079%{transform:translate(599.00px,-27.44px)}
+78.571%{transform:translate(603.00px,-32.28px)}
+78.941%{transform:translate(606.00px,-35.51px)}
+79.310%{transform:translate(609.00px,-38.4px)}
+79.803%{transform:translate(613.00px,-41.71px)}
+80.296%{transform:translate(617.00px,-44.42px)}
+80.665%{transform:translate(620.00px,-46.05px)}
+81.034%{transform:translate(623.00px,-47.35px)}
+81.527%{transform:translate(627.00px,-48.53px)}
+82.020%{transform:translate(631.00px,-49.11px)}
+82.389%{transform:translate(634.00px,-49.15px)}
+82.759%{transform:translate(637.00px,-48.85px)}
+83.251%{transform:translate(641.00px,-47.91px)}
+83.744%{transform:translate(645.00px,-46.36px)}
+84.113%{transform:translate(648.00px,-44.8px)}
+84.483%{transform:translate(651.00px,-42.9px)}
+84.975%{transform:translate(655.00px,-39.83px)}
+85.468%{transform:translate(659.00px,-36.16px)}
+85.837%{transform:translate(662.00px,-33px)}
+86.207%{transform:translate(665.00px,-36.5px)}
+86.700%{transform:translate(669.00px,-40.63px)}
+87.192%{transform:translate(673.00px,-44.15px)}
+87.562%{transform:translate(676.00px,-46.39px)}
+87.931%{transform:translate(679.00px,-48.29px)}
+88.424%{transform:translate(683.00px,-50.3px)}
+88.916%{transform:translate(687.00px,-51.69px)}
+89.286%{transform:translate(690.00px,-52.34px)}
+89.655%{transform:translate(693.00px,-52.64px)}
+90.148%{transform:translate(697.00px,-52.52px)}
+90.640%{transform:translate(701.00px,-51.79px)}
+91.010%{transform:translate(704.00px,-50.84px)}
+91.379%{transform:translate(707.00px,-49.55px)}
+91.872%{transform:translate(711.00px,-47.29px)}
+92.365%{transform:translate(715.00px,-44.43px)}
+92.734%{transform:translate(718.00px,-41.89px)}
+93.103%{transform:translate(721.00px,-39px)}
+93.596%{transform:translate(725.00px,-40.17px)}
+94.089%{transform:translate(729.00px,-40.72px)}
+94.581%{transform:translate(733.00px,-40.67px)}
+94.828%{transform:translate(735.00px,-40.42px)}
+95.320%{transform:translate(739.00px,-39.46px)}
+95.813%{transform:translate(743.00px,-37.89px)}
+96.305%{transform:translate(747.00px,-35.71px)}
+96.552%{transform:translate(749.00px,-34.4px)}
+97.044%{transform:translate(753.00px,-31.31px)}
+97.537%{transform:translate(757.00px,-27.61px)}
+98.030%{transform:translate(761.00px,-23.3px)}
+98.522%{transform:translate(765.00px,-18.39px)}
+99.015%{transform:translate(769.00px,-12.87px)}
+99.507%{transform:translate(773.00px,-6.74px)}
+100.000%{transform:translate(777.00px,0px)}
+}
+@keyframes stride{0%,100%{transform:scaleX(1)}25%,75%{transform:scaleX(.5)}50%{transform:scaleX(-1)}}
+@keyframes trail{50%{transform:translateY(-2px)}}
+</style>
+<defs><clipPath id="track"><rect x="0" y="-93" width="739" height="94"/></clipPath></defs>
+<g transform="translate(30.5 319)" clip-path="url(#track)">
+  <rect x="0" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="14" y="-8" width="11" height="8" fill="#686868"><title>6 contributions this week</title></rect>
+  <rect x="28" y="-14" width="11" height="14" fill="#686868"><title>33 contributions this week</title></rect>
+  <rect x="42" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="56" y="-8" width="11" height="8" fill="#686868"><title>5 contributions this week</title></rect>
+  <rect x="70" y="-15" width="11" height="15" fill="#686868"><title>44 contributions this week</title></rect>
+  <rect x="84" y="-12" width="11" height="12" fill="#686868"><title>23 contributions this week</title></rect>
+  <rect x="98" y="-15" width="11" height="15" fill="#686868"><title>43 contributions this week</title></rect>
+  <rect x="112" y="-8" width="11" height="8" fill="#686868"><title>5 contributions this week</title></rect>
+  <rect x="126" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="140" y="-10" width="11" height="10" fill="#686868"><title>12 contributions this week</title></rect>
+  <rect x="154" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="168" y="-6" width="11" height="6" fill="#686868"><title>1 contributions this week</title></rect>
+  <rect x="182" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="196" y="-11" width="11" height="11" fill="#686868"><title>15 contributions this week</title></rect>
+  <rect x="210" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="224" y="-8" width="11" height="8" fill="#686868"><title>6 contributions this week</title></rect>
+  <rect x="238" y="-6" width="11" height="6" fill="#686868"><title>1 contributions this week</title></rect>
+  <rect x="252" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="266" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="280" y="-6" width="11" height="6" fill="#686868"><title>2 contributions this week</title></rect>
+  <rect x="294" y="-8" width="11" height="8" fill="#686868"><title>6 contributions this week</title></rect>
+  <rect x="308" y="-7" width="11" height="7" fill="#686868"><title>4 contributions this week</title></rect>
+  <rect x="322" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="336" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="350" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="364" y="0" width="11" height="0" fill="#686868"><title>0 contributions this week</title></rect>
+  <rect x="378" y="-6" width="11" height="6" fill="#686868"><title>1 contributions this week</title></rect>
+  <rect x="392" y="-11" width="11" height="11" fill="#686868"><title>19 contributions this week</title></rect>
+  <rect x="406" y="-7" width="11" height="7" fill="#686868"><title>3 contributions this week</title></rect>
+  <rect x="420" y="-9" width="11" height="9" fill="#686868"><title>9 contributions this week</title></rect>
+  <rect x="434" y="-11" width="11" height="11" fill="#686868"><title>18 contributions this week</title></rect>
+  <rect x="448" y="-10" width="11" height="10" fill="#686868"><title>12 contributions this week</title></rect>
+  <rect x="462" y="-9" width="11" height="9" fill="#686868"><title>8 contributions this week</title></rect>
+  <rect x="476" y="-7" width="11" height="7" fill="#686868"><title>4 contributions this week</title></rect>
+  <rect x="490" y="-13" width="11" height="13" fill="#686868"><title>25 contributions this week</title></rect>
+  <rect x="504" y="-12" width="11" height="12" fill="#686868"><title>22 contributions this week</title></rect>
+  <rect x="518" y="-13" width="11" height="13" fill="#686868"><title>26 contributions this week</title></rect>
+  <rect x="532" y="-12" width="11" height="12" fill="#686868"><title>20 contributions this week</title></rect>
+  <rect x="546" y="-12" width="11" height="12" fill="#686868"><title>21 contributions this week</title></rect>
+  <rect x="560" y="-17" width="11" height="17" fill="#686868"><title>58 contributions this week</title></rect>
+  <rect x="574" y="-18" width="11" height="18" fill="#686868"><title>62 contributions this week</title></rect>
+  <rect x="588" y="-22" width="11" height="22" fill="#686868"><title>108 contributions this week</title></rect>
+  <rect x="602" y="-14" width="11" height="14" fill="#686868"><title>35 contributions this week</title></rect>
+  <rect x="616" y="-13" width="11" height="13" fill="#686868"><title>25 contributions this week</title></rect>
+  <rect x="630" y="-13" width="11" height="13" fill="#686868"><title>25 contributions this week</title></rect>
+  <rect x="644" y="-22" width="11" height="22" fill="#686868"><title>114 contributions this week</title></rect>
+  <rect x="658" y="-24" width="11" height="24" fill="#686868"><title>131 contributions this week</title></rect>
+  <rect x="672" y="-33" width="11" height="33" fill="#686868"><title>286 contributions this week</title></rect>
+  <rect x="686" y="-15" width="11" height="15" fill="#686868"><title>43 contributions this week</title></rect>
+  <rect x="700" y="-39" width="11" height="39" fill="#686868"><title>416 contributions this week</title></rect>
+  <rect x="714" y="-29" width="11" height="29" fill="#686868"><title>211 contributions this week</title></rect>
+  <rect x="728" y="-23" width="11" height="23" fill="#686868"><title>129 contributions this week</title></rect>
+  <path stroke="#777" d="M0 0H742"/>
+  <g id="runner" transform="translate(343 -7)" fill="#fafafa">
+    <g id="stride"><path d="M-5 -6h4v4h-5v2h-4v-4h5z M2 -6h4v4h3v2H2z"/></g>
+    <path d="M-5 -14h11v9H-5z M-9 -12h3v5h-3z M7 -13h3v5H7z"/>
+    <path id="scarf" fill="#bcbcbc" d="M-5 -15h-6v-2h-8v3h6v2h8z"/>
+    <path d="M-8 -23h2v-2H8v2h2v9H8v2H-6v-2h-2z"/>
+    <path d="M-3 -22h12v7H-3z" fill="#101010"/>
+    <path d="M0 -20h2v3H0z M6 -20h2v3H6z"/>
+  </g>
+</g>
+<text x="31" y="348">28 Dec 2025 – 28 Dec 2026</text>
+<text x="581" y="348">Less</text>
+<rect x="628" y="337" width="12" height="12" rx="2" fill="#282828"/>
+<rect x="645" y="337" width="12" height="12" rx="2" fill="#575757"/>
+<rect x="662" y="337" width="12" height="12" rx="2" fill="#8a8a8a"/>
+<rect x="679" y="337" width="12" height="12" rx="2" fill="#bebebe"/>
+<rect x="696" y="337" width="12" height="12" rx="2" fill="#fafafa"/>
+<text x="725" y="348">More</text>
 </svg>

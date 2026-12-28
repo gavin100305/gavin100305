@@ -1,4 +1,5 @@
 // This public endpoint is the GitHub calendar used by the portfolio.
+import { runner } from './runner.mjs';
 import assert from 'node:assert/strict';
 import { writeFile } from 'node:fs/promises';
 
@@ -42,19 +43,20 @@ const stats = [
   [best + ' days', 'Longest streak'],
 ];
 const summary = stats.map(([value,label]) => label + ': ' + value).join('. ');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 282" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="15">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" font-family="Arial,sans-serif" fill="#bcbcbc" font-size="15">
 <title>${range}. ${summary}</title>
-<rect x=".5" y=".5" width="799" height="281" rx="12" fill="#101010" stroke="#393939"/>
+<rect x=".5" y=".5" width="799" height="369" rx="12" fill="#101010" stroke="#393939"/>
 ${stats.map(([value,label], i) => `<g transform="translate(${32 + i*193} 0)">
   <text y="46" font-size="30" font-weight="bold" fill="#fafafa">${value}</text>
   <text y="70" font-size="17">${label}</text>
 </g>`).join('\n')}
 <path d="M31 91H769" stroke="#363636"/>
 ${cells.join('\n')}
-<text x="31" y="260">${range}</text>
-<text x="581" y="260">Less</text>
-${colors.map((c,i)=>`<rect x="${628+i*17}" y="249" width="12" height="12" rx="2" fill="${c}"/>`).join('\n')}
-<text x="725" y="260">More</text>
+${runner(days, offset, left, step)}
+<text x="31" y="348">${range}</text>
+<text x="581" y="348">Less</text>
+${colors.map((c,i)=>`<rect x="${628+i*17}" y="337" width="12" height="12" rx="2" fill="${c}"/>`).join('\n')}
+<text x="725" y="348">More</text>
 </svg>\n`;
 await writeFile(new URL('../public/calendar.svg', import.meta.url), svg);
 console.log(range, summary);
