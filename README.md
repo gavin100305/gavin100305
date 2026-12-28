@@ -4,15 +4,36 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
 
 **Things I’ve built**
 
-<p align="center">
-  <a href="https://github.com/gavin100305/arcade"><img width="32%" src="public/arcade.svg" alt="Arcade — multiplayer games you control with your phone"></a>
-  <a href="https://github.com/gavin100305/rowgrain"><img width="32%" src="public/rowgrain.svg" alt="Rowgrain — explore spreadsheets locally in your browser"></a>
-  <a href="https://github.com/gavin100305/skeuomorphism-lib"><img width="32%" src="public/skeuomorphism.svg" alt="Skeuomorphism UI — tactile React and React Native components"></a>
-  <br>
-  <a href="https://grabarcade.vercel.app/games/football"><img width="32%" src="public/play.svg" alt="Play a penalty shootout in Arcade"></a>
-  <a href="https://rowgrain.vercel.app/"><img width="32%" src="public/explore.svg" alt="Explore a spreadsheet in Rowgrain"></a>
-  <a href="https://skeuomorphismui.vercel.app/docs/vinyl-player"><img width="32%" src="public/spin.svg" alt="Spin a record in the React vinyl player"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://grabarcade.vercel.app/"><img src="public/arcade.webp" width="100%" alt="Arcade homepage"></a>
+      <br><strong>Arcade</strong>
+      <br>Scan a QR code and use your phone to play games with friends on one screen.
+      <p><a href="https://grabarcade.vercel.app/games/football">Play football ↗</a> · <a href="https://github.com/gavin100305/arcade">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rowgrain.vercel.app/"><img src="public/rowgrain.webp" width="100%" alt="Rowgrain homepage"></a>
+      <br><strong>Rowgrain</strong>
+      <br>Spot duplicates and chart CSV or Excel data entirely in your browser.
+      <p><a href="https://rowgrain.vercel.app/">Explore data ↗</a> · <a href="https://github.com/gavin100305/rowgrain">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://skeuomorphismui.vercel.app/"><img src="public/skeuomorphism-ui.webp" width="100%" alt="Skeuomorphism UI homepage"></a>
+      <br><strong>Skeuomorphism UI</strong>
+      <br>Tactile React components, from knobs and switches to a working record player.
+      <p><a href="https://skeuomorphismui.vercel.app/docs/vinyl-player">Try the player ↗</a> · <a href="https://github.com/gavin100305/skeuomorphism-lib">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://getdaytrace.vercel.app/"><img src="public/daytrace.webp" width="100%" alt="Daytrace homepage"></a>
+      <br><strong>Daytrace</strong>
+      <br>Track time across apps and websites. Your activity stays on your Mac.
+      <p><a href="https://getdaytrace.vercel.app/">View Mac app ↗</a></p>
+    </td>
+  </tr>
+</table>
 
 **Tech stack**
 
