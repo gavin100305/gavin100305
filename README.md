@@ -18,7 +18,7 @@ Hey, I’m Gavin. I study computer engineering and build things for the web and 
 
 <picture>
   <source media="(max-width: 600px)" srcset="public/stack-mobile.svg">
-  <img src="public/stack.svg" width="100%" alt="GS circuit board connecting TypeScript, React, Next.js, Three.js, Swift, Python, Node.js, FastAPI, PostgreSQL, Supabase, Git and Docker">
+  <img src="public/stack.svg" width="100%" alt="Tech stack featuring TypeScript, React, Next.js, Three.js, Swift, Python, Node.js, FastAPI, PostgreSQL, Supabase, Git and Docker">
 </picture>
 
 **GitHub activity**
