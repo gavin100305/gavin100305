@@ -17,7 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/calendar.mjs
+      - name: Generate animated desktop and mobile calendars
+        run: node scripts/calendar.mjs
       - run: node scripts/recent.mjs
       - name: Save changed activity
         run: |
