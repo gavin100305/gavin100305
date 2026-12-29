@@ -2,67 +2,67 @@
 <title>Monthly GitHub contributions and language share</title>
 <rect x=".5" y=".5" width="399" height="227" fill="#101010" stroke="#393939"/>
   <text x="20" y="31" font-size="19" font-weight="bold">Monthly contributions</text>
-  <text x="20" y="53" fill="#bcbcbc" font-size="14">Through 2026-12-28</text>
-  <g font-size="12" text-anchor="middle"><rect x="26" y="179.34747474747473" width="18" height="4.652525252525253" fill="#38c971"/>
-      <text x="35" y="172.34747474747473" >47</text><text x="35" y="206" fill="#bcbcbc">Jan</text>
-<rect x="56" y="172.6161616161616" width="18" height="11.383838383838384" fill="#38c971"/>
-      <text x="65" y="165.6161616161616" >115</text><text x="65" y="206" fill="#bcbcbc">Feb</text>
+  <text x="20" y="53" fill="#bcbcbc" font-size="14">Through 2026-12-29</text>
+  <g font-size="12" text-anchor="middle"><rect x="26" y="179.56689124157845" width="18" height="4.433108758421559" fill="#38c971"/>
+      <text x="35" y="172.56689124157845" >47</text><text x="35" y="206" fill="#bcbcbc">Jan</text>
+<rect x="56" y="173.15303176130894" width="18" height="10.84696823869105" fill="#38c971"/>
+      <text x="65" y="166.15303176130894" >115</text><text x="65" y="206" fill="#bcbcbc">Feb</text>
 <rect x="86" y="182" width="18" height="2" fill="#38c971"/>
       <text x="95" y="175" >16</text><text x="95" y="206" fill="#bcbcbc">Mar</text>
-<rect x="116" y="181.9212121212121" width="18" height="2.0787878787878786" fill="#38c971"/>
-      <text x="125" y="174.9212121212121" >21</text><text x="125" y="206" fill="#bcbcbc">Apr</text>
+<rect x="116" y="182" width="18" height="2" fill="#38c971"/>
+      <text x="125" y="175" >21</text><text x="125" y="206" fill="#bcbcbc">Apr</text>
 <rect x="146" y="182" width="18" height="2" fill="#38c971"/>
       <text x="155" y="175" >12</text><text x="155" y="206" fill="#bcbcbc">May</text>
 <rect x="176" y="182" width="18" height="2" fill="#38c971"/>
       <text x="185" y="175" >13</text><text x="185" y="206" fill="#bcbcbc">Jun</text>
-<rect x="206" y="180.83232323232323" width="18" height="3.1676767676767676" fill="#38c971"/>
-      <text x="215" y="173.83232323232323" >32</text><text x="215" y="206" fill="#bcbcbc">Jul</text>
-<rect x="236" y="179.44646464646465" width="18" height="4.553535353535353" fill="#38c971"/>
-      <text x="245" y="172.44646464646465" >46</text><text x="245" y="206" fill="#bcbcbc">Aug</text>
-<rect x="266" y="174.59595959595958" width="18" height="9.404040404040405" fill="#38c971"/>
-      <text x="275" y="167.59595959595958" >95</text><text x="275" y="206" fill="#bcbcbc">Sep</text>
-<rect x="296" y="156.4808080808081" width="18" height="27.51919191919192" fill="#38c971"/>
-      <text x="305" y="149.4808080808081" >278</text><text x="305" y="206" fill="#bcbcbc">Oct</text>
-<rect x="326" y="145.39393939393938" width="18" height="38.60606060606061" fill="#38c971"/>
-      <text x="335" y="138.39393939393938" >390</text><text x="335" y="206" fill="#bcbcbc">Nov</text>
+<rect x="206" y="180.98171318575552" width="18" height="3.018286814244466" fill="#38c971"/>
+      <text x="215" y="173.98171318575552" >32</text><text x="215" y="206" fill="#bcbcbc">Jul</text>
+<rect x="236" y="179.6612127045236" width="18" height="4.338787295476419" fill="#38c971"/>
+      <text x="245" y="172.6612127045236" >46</text><text x="245" y="206" fill="#bcbcbc">Aug</text>
+<rect x="266" y="175.03946102021175" width="18" height="8.960538979788257" fill="#38c971"/>
+      <text x="275" y="168.03946102021175" >95</text><text x="275" y="206" fill="#bcbcbc">Sep</text>
+<rect x="296" y="157.7786333012512" width="18" height="26.221366698748795" fill="#38c971"/>
+      <text x="305" y="150.7786333012512" >278</text><text x="305" y="206" fill="#bcbcbc">Oct</text>
+<rect x="326" y="147.21462945139558" width="18" height="36.785370548604426" fill="#38c971"/>
+      <text x="335" y="140.21462945139558" >390</text><text x="335" y="206" fill="#bcbcbc">Nov</text>
 <rect x="356" y="86" width="18" height="98" fill="#86f7a9"/>
-      <text x="365" y="79" >990</text><text x="365" y="206" fill="#bcbcbc">Dec</text></g>
+      <text x="365" y="79" >1039</text><text x="365" y="206" fill="#bcbcbc">Dec</text></g>
 <g transform="translate(0 242)"><rect x=".5" y=".5" width="399" height="227" fill="#101010" stroke="#393939"/>
   <text x="20" y="31" font-size="19" font-weight="bold">Languages</text>
   <text x="20" y="53" fill="#bcbcbc" font-size="14">By bytes in public repos, excluding forks</text>
   <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#58bfff" stroke-width="19" stroke-dasharray="63.86055449995488 100"
+      stroke="#58bfff" stroke-width="19" stroke-dasharray="63.83848218417904 100"
       stroke-dashoffset="0" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="85" r="5" fill="#58bfff"/>
       <text x="193" y="90" >Python</text>
-      <text x="380" y="90" text-anchor="end">63.9%</text>
+      <text x="380" y="90" text-anchor="end">63.8%</text>
 <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#3985ed" stroke-width="19" stroke-dasharray="14.276031995548111 100"
-      stroke-dashoffset="-63.86055449995488" transform="rotate(-90 92 144)"/>
+      stroke="#3985ed" stroke-width="19" stroke-dasharray="14.27252206509091 100"
+      stroke-dashoffset="-63.83848218417904" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="108" r="5" fill="#3985ed"/>
       <text x="193" y="113" >TypeScript</text>
       <text x="380" y="113" text-anchor="end">14.3%</text>
 <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#ffe04b" stroke-width="19" stroke-dasharray="10.396970349187102 100"
-      stroke-dashoffset="-78.136586495503" transform="rotate(-90 92 144)"/>
+      stroke="#ffe04b" stroke-width="19" stroke-dasharray="10.404367419653907 100"
+      stroke-dashoffset="-78.11100424926995" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="131" r="5" fill="#ffe04b"/>
       <text x="193" y="136" >JavaScript</text>
       <text x="380" y="136" text-anchor="end">10.4%</text>
 <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#ff744f" stroke-width="19" stroke-dasharray="6.998251811752155 100"
-      stroke-dashoffset="-88.5335568446901" transform="rotate(-90 92 144)"/>
+      stroke="#ff744f" stroke-width="19" stroke-dasharray="6.99583447966187 100"
+      stroke-dashoffset="-88.51537166892386" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="154" r="5" fill="#ff744f"/>
       <text x="193" y="159" >HTML</text>
       <text x="380" y="159" text-anchor="end">7.0%</text>
 <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#ff85ae" stroke-width="19" stroke-dasharray="2.7701583411933717 100"
-      stroke-dashoffset="-95.53180865644225" transform="rotate(-90 92 144)"/>
+      stroke="#ff85ae" stroke-width="19" stroke-dasharray="2.791347382626756 100"
+      stroke-dashoffset="-95.51120614858573" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="177" r="5" fill="#ff85ae"/>
       <text x="193" y="182" >CSS</text>
       <text x="380" y="182" text-anchor="end">2.8%</text>
 <circle cx="92" cy="144" r="55" pathLength="100" fill="none"
-      stroke="#999" stroke-width="19" stroke-dasharray="1.6980330023643837 100"
-      stroke-dashoffset="-98.30196699763562" transform="rotate(-90 92 144)"/>
+      stroke="#999" stroke-width="19" stroke-dasharray="1.6974464687875144 100"
+      stroke-dashoffset="-98.30255353121248" transform="rotate(-90 92 144)"/>
       <circle cx="181" cy="200" r="5" fill="#999"/>
       <text x="193" y="205" >Other</text>
       <text x="380" y="205" text-anchor="end">1.7%</text></g>
