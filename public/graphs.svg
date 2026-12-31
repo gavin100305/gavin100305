@@ -2,11 +2,11 @@
 <title>Monthly GitHub contributions and language share</title>
 <rect x=".5" y=".5" width="399" height="227" fill="#101010" stroke="#393939"/>
   <text x="20" y="31" font-size="19" font-weight="bold">Monthly contributions</text>
-  <text x="20" y="53" fill="#bcbcbc" font-size="14">Through 2026-12-30</text>
-  <g font-size="12" text-anchor="middle"><rect x="26" y="179.56689124157845" width="18" height="4.433108758421559" fill="#38c971"/>
-      <text x="35" y="172.56689124157845" >47</text><text x="35" y="206" fill="#bcbcbc">Jan</text>
-<rect x="56" y="173.15303176130894" width="18" height="10.84696823869105" fill="#38c971"/>
-      <text x="65" y="166.15303176130894" >115</text><text x="65" y="206" fill="#bcbcbc">Feb</text>
+  <text x="20" y="53" fill="#bcbcbc" font-size="14">Through 2026-12-31</text>
+  <g font-size="12" text-anchor="middle"><rect x="26" y="180.03273040482344" width="18" height="3.967269595176572" fill="#38c971"/>
+      <text x="35" y="173.03273040482344" >47</text><text x="35" y="206" fill="#bcbcbc">Jan</text>
+<rect x="56" y="174.2928509905254" width="18" height="9.707149009474591" fill="#38c971"/>
+      <text x="65" y="167.2928509905254" >115</text><text x="65" y="206" fill="#bcbcbc">Feb</text>
 <rect x="86" y="182" width="18" height="2" fill="#38c971"/>
       <text x="95" y="175" >16</text><text x="95" y="206" fill="#bcbcbc">Mar</text>
 <rect x="116" y="182" width="18" height="2" fill="#38c971"/>
@@ -15,18 +15,18 @@
       <text x="155" y="175" >12</text><text x="155" y="206" fill="#bcbcbc">May</text>
 <rect x="176" y="182" width="18" height="2" fill="#38c971"/>
       <text x="185" y="175" >13</text><text x="185" y="206" fill="#bcbcbc">Jun</text>
-<rect x="206" y="180.98171318575552" width="18" height="3.018286814244466" fill="#38c971"/>
-      <text x="215" y="173.98171318575552" >32</text><text x="215" y="206" fill="#bcbcbc">Jul</text>
-<rect x="236" y="179.6612127045236" width="18" height="4.338787295476419" fill="#38c971"/>
-      <text x="245" y="172.6612127045236" >46</text><text x="245" y="206" fill="#bcbcbc">Aug</text>
-<rect x="266" y="175.03946102021175" width="18" height="8.960538979788257" fill="#38c971"/>
-      <text x="275" y="168.03946102021175" >95</text><text x="275" y="206" fill="#bcbcbc">Sep</text>
-<rect x="296" y="157.7786333012512" width="18" height="26.221366698748795" fill="#38c971"/>
-      <text x="305" y="150.7786333012512" >278</text><text x="305" y="206" fill="#bcbcbc">Oct</text>
-<rect x="326" y="147.21462945139558" width="18" height="36.785370548604426" fill="#38c971"/>
-      <text x="335" y="140.21462945139558" >390</text><text x="335" y="206" fill="#bcbcbc">Nov</text>
+<rect x="206" y="181.29888027562447" width="18" height="2.7011197243755385" fill="#38c971"/>
+      <text x="215" y="174.29888027562447" >32</text><text x="215" y="206" fill="#bcbcbc">Jul</text>
+<rect x="236" y="180.11714039621017" width="18" height="3.882859603789836" fill="#38c971"/>
+      <text x="245" y="173.11714039621017" >46</text><text x="245" y="206" fill="#bcbcbc">Aug</text>
+<rect x="266" y="175.98105081826012" width="18" height="8.01894918173988" fill="#38c971"/>
+      <text x="275" y="168.98105081826012" >95</text><text x="275" y="206" fill="#bcbcbc">Sep</text>
+<rect x="296" y="160.53402239448752" width="18" height="23.46597760551249" fill="#38c971"/>
+      <text x="305" y="153.53402239448752" >278</text><text x="305" y="206" fill="#bcbcbc">Oct</text>
+<rect x="326" y="151.08010335917314" width="18" height="32.91989664082687" fill="#38c971"/>
+      <text x="335" y="144.08010335917314" >390</text><text x="335" y="206" fill="#bcbcbc">Nov</text>
 <rect x="356" y="86" width="18" height="98" fill="#86f7a9"/>
-      <text x="365" y="79" >1039</text><text x="365" y="206" fill="#bcbcbc">Dec</text></g>
+      <text x="365" y="79" >1161</text><text x="365" y="206" fill="#bcbcbc">Dec</text></g>
 <g transform="translate(414 0)"><rect x=".5" y=".5" width="399" height="227" fill="#101010" stroke="#393939"/>
   <text x="20" y="31" font-size="19" font-weight="bold">Languages</text>
   <text x="20" y="53" fill="#bcbcbc" font-size="14">By bytes in public repos, excluding forks</text>
